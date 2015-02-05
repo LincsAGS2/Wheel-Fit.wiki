@@ -19,168 +19,330 @@ https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet
 
 o	As a PE teacher I would like a dodgeball game mode so people who use wheelchairs can play physical activities
 
+ * Estimated Time:
+ * Acceptance Criteria 1:
+ * Status: 
+
 
 ---
 
 o	As a sports minister I would like to see sport idols who use wheelchairs as playable characters so people can play as their heroes from the Olympics
 
+ * Estimated Time:
+ * Acceptance Criteria 1:
+ * Status:
 
 ---
 
 o	As a mother I would like a game that my wheelchair bound son can interact with so he can play a game
 
+ * Estimated Time:
+ * Acceptance Criteria 1:
+ * Status:
 
 ---
 
 o	As a nine year old girl I want to play a Kinect game with my able-bodied friends so I can have fun with them
 
+ * Estimated Time:
+ * Acceptance Criteria 1:
+ * Status:
+
 ---
 
 o	As a gamer I want to have a leader board system so I can see how well I have done when compared to others who play the game
+
+ * Estimated Time:
+ * Acceptance Criteria 1:
+ * Status:
 
 ---
 
 o	As a casual gamer I would like some Easter eggs in the game so we can see some jokes or funny features the team creating the game can think of to help enjoy the experience of the game
 
+ * Estimated Time:
+ * Acceptance Criteria 1:
+ * Status:
+
 ---
 
 o	As a fitness expert I would like to see a rating to see how much energy the user is using and how many calories they burn so we can see how much work we must do while playing the game
+
+ * Estimated Time:
+ * Acceptance Criteria 1:
+ * Status:
 
 ---
 
 o	As a woman in her forties I would like to be told when I should take a break from the game so I get a good amount of exercise before being told I should rest
 
+ * Estimated Time:
+ * Acceptance Criteria 1:
+ * Status:
+
 ---
 
 o	As an RPG gamer I would like to have dialogue options when speaking to my instructor so it feels like they are telling me if I have done well or not
+
+ * Estimated Time:
+ * Acceptance Criteria 1:
+ * Status:
 
 ---
 
 o	As a runner I would like a daily objective/goal in the game so I can tell how far I am improving my fitness and give myself a target to hit every day when playing the game
 
+ * Estimated Time:
+ * Acceptance Criteria 1:
+ * Status:
+
 ---
 
 o	As a competitive player I want my score to be recorded and displayed to me so I can challenge myself and my friends
+
+ * Estimated Time:
+ * Acceptance Criteria 1:
+ * Status:
 
 ---
 
 o	As a wheelchair user I want menus I can navigate with my chair so that I don’t have to use any other controllers or devices to play the game
 
+ * Estimated Time:
+ * Acceptance Criteria 1:
+ * Status:
+
 ---
 
 o	As a player I want customizable character avatars so that I can play as the character of my choosing and show off my identity
+
+ * Estimated Time:
+ * Acceptance Criteria 1:
+ * Status:
 
 ---
 
 o	As an executive I want the game to be expandable so that I can add more content after the game has be released, this content could be paid for to generate more profit
 
+ * Estimated Time:
+ * Acceptance Criteria 1:
+ * Status:
+
 ---
 
 o	As a console gamer I want the experience of playing the game to be the same from PC to Console so that it feels familiar whenever and wherever I play the game
+
+ * Estimated Time:
+ * Acceptance Criteria 1:
+ * Status:
 
 ---
 
 o	As a music lover I want the music in the game to enthuse to work out so that I am able to play the game for longer and gain more from it
 
+ * Estimated Time:
+ * Acceptance Criteria 1:
+ * Status:
+
 ---
 
 o	As a physician I want the exercises in the game to be well thought out and inspired by professional advice so that I can be sure the players are getting the most from the game and doing it safely
+
+ * Estimated Time:
+ * Acceptance Criteria 1:
+ * Status:
 
 ---
 
 o	As a player with colour blindness I want an option to make the colours in the game as visible to me as possible so that I don’t miss details in the game
 
+ * Estimated Time:
+ * Acceptance Criteria 1:
+ * Status:
+
 ---
 
 o	As a player I want user created content so that I can add in new stuff when the old stuff gets boring
+
+ * Estimated Time:
+ * Acceptance Criteria 1:
+ * Status:
 
 ---
 
 o	As an artist I want textured 3D models so that there is a good sense of depth and feel in the game and it looks as realistic as possible
 
+ * Estimated Time:
+ * Acceptance Criteria 1:
+ * Status:
+
 ---
 
 o	As a fitness enthusiast I would like a game mode that requires upper body strength so that I can stay fit now I am no longer able bodied
+
+ * Estimated Time:
+ * Acceptance Criteria 1:
+ * Status:
 
 ---
 
 o	As a new wheelchair user I want a game mode that involves moving so that my chair control improves
 
+ * Estimated Time:
+ * Acceptance Criteria 1:
+ * Status:
+
 ---
 
 o	As an ex personal trainer who is no longer able bodied I want game modes that help continue fitness development
+
+ * Estimated Time:
+ * Acceptance Criteria 1:
+ * Status:
 
 ---
 
 o	As a member of a family with multiple wheelchair users I want a game with mode to suit all of us so we can continue to play together
 
+ * Estimated Time:
+ * Acceptance Criteria 1:
+ * Status:
+
 ---
 
 o	As a friend of a wheelchair bound individual I want game modes that allow multiplayer interaction so we can still take part in the same game
+
+ * Estimated Time:
+ * Acceptance Criteria 1:
+ * Status:
 
 ---
 
 o	As a big fan of casual gaming I want a game that lets you progress without playing for hours
 
+ * Estimated Time:
+ * Acceptance Criteria 1:
+ * Status:
+
 ---
 
 o	As someone that has wheelchair bound individuals I want a game that demonstrate what it is like to use the chair on a daily basis, moving, control etc, this means it will be easier to relate to them
+
+ * Estimated Time:
+ * Acceptance Criteria 1:
+ * Status:
 
 ---
 
 o	I am wheelchair bound but interested in getting into body building, because of this I want game modes that help achieve this
 
+ * Estimated Time:
+ * Acceptance Criteria 1:
+ * Status:
+
 ---
 
 o	Recently wheelchair bound I want a game that helps track progress to help improve ability
+
+ * Estimated Time:
+ * Acceptance Criteria 1:
+ * Status:
 
 ---
 
 o	I wish to improve general fitness even though I am wheelchair bound but I find it hard to stick to plans, I want a game that gives achievements to keep me interested
 
+ * Estimated Time:
+ * Acceptance Criteria 1:
+ * Status:
+
 ---
 
 o	As a father I want a multiplayer game to play with my young son
+
+ * Estimated Time:
+ * Acceptance Criteria 1:
+ * Status:
 
 ---
 
 o	As a mother I want a non-violent game so that my children can play without worry
 
+ * Estimated Time:
+ * Acceptance Criteria 1:
+ * Status:
+
 ---
 
 o	As a sports enthusiast I want a game that will help me adapt to the wheel chair so that I can play sports
+
+ * Estimated Time:
+ * Acceptance Criteria 1:
+ * Status:
 
 ---
 
 o	As a fan of fitness games I want a game with a variety of modes
 
+ * Estimated Time:
+ * Acceptance Criteria 1:
+ * Status:
+
 ---
 
 o	As a young child I want the interface to be simple so that I can easily understand and play the game
+
+ * Estimated Time:
+ * Acceptance Criteria 1:
+ * Status:
 
 ---
 
 o	As a music enthusiast I want to be able to put my own playlist in the game so that I can listen to them as I play
 
+ * Estimated Time:
+ * Acceptance Criteria 1:
+ * Status:
+
 ---
 
 o	As a recently disabled person I want multiple difficulty modes so I can slowly work up to the harder difficulties
+
+ * Estimated Time:
+ * Acceptance Criteria 1:
+ * Status:
 
 ---
 
 o	As a sporty person I want a way to track my progress as I play the game so that I know how much I have progressed as I play the game
 
+ * Estimated Time:
+ * Acceptance Criteria 1:
+ * Status:
+
 ---
 
 o	As a person who gives up easily I want the game to motivate me to try harder so that I can keep coming back to the game
+
+ * Estimated Time:
+ * Acceptance Criteria 1:
+ * Status:
 
 ---
 
 o	As a deaf person I want a game that gives clear visual feedback to that I can easily distinguish what is going on the screen
 
+ * Estimated Time:
+ * Acceptance Criteria 1:
+ * Status:
+
 ---
 
 o	As a blind person I would like sound feedback so that I know my score
+
+ * Estimated Time:
+ * Acceptance Criteria 1:
+ * Status:
 
 ---
 
