@@ -26,6 +26,7 @@ o	As a sports minister I would like to see sport idols who use wheelchairs as pl
 
 
 ---
+
 o	As a mother I would like a game that my wheelchair bound son can interact with so he can play a game
 
 
@@ -54,7 +55,9 @@ o	As a woman in her forties I would like to be told when I should take a break f
 o	As an RPG gamer I would like to have dialogue options when speaking to my instructor so it feels like they are telling me if I have done well or not
 
 ---
+
 o	As a runner I would like a daily objective/goal in the game so I can tell how far I am improving my fitness and give myself a target to hit every day when playing the game
+
 ---
 
 o	As a competitive player I want my score to be recorded and displayed to me so I can challenge myself and my friends
