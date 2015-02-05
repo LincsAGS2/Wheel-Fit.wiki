@@ -434,7 +434,21 @@ Ready Stories
 ---
 ---
 
+As a gamer I would like an intuitive and easy to use control system that allows me to pick up the game and play whenever I want
+
+ * Estimated Time: 4 hours
+ * Acceptance Criteria 1: Detects left and right chair rotation
+ * Acceptance Criteria 2: On-screen representation of movement
+ * Acceptance Criteria 3: Realistic representation of chair rotation angles
+ * Acceptance Criteria 4: Evidence of feedback and interaction with the game
+ * Status: Pending
+
+---
+
+Assets - other skiers, slalom gate, trees, snow drift, avalanche from the side, scenery, character model?
+Mechanics - Linking left and right input to the left and right movement of the character, collisions with obstacles, game over on obstacle hit, random spawning of obstacles to create the course.
+Scoring and saving scores - way to view your highest scores per game
+Really Simple menu with play obstacle course, high scores and quits buttons
+
+
 As a 
-
-
-	
