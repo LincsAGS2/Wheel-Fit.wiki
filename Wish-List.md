@@ -346,4 +346,87 @@ o	As a blind person I would like sound feedback so that I know my score
 
 ---
 
-o	
+o	As a young girl i would like to see the game with lots of pretty colours
+
+ * Estimated Time:
+ * Acceptance Criteria 1:
+ * Status:
+
+---
+
+o	As a mother i would like the game to be child friendly and use simplified language so my kids can play easily
+
+ * Estimated Time:
+ * Acceptance Criteria 1:
+ * Status:
+
+---
+
+o	As a player with colour blindness i would like to see an option to change the colours so it is easier for me to see the game
+
+ * Estimated Time:
+ * Acceptance Criteria 1:
+ * Status:
+
+---
+
+o	As a regular gamer, i would like the game to be fairly challenging so i do not lose interest
+
+ * Estimated Time:
+ * Acceptance Criteria 1:
+ * Status:
+
+---
+
+o	As an older man i would like the game to be patient with my progress and not punish me for it
+
+ * Estimated Time:
+ * Acceptance Criteria 1:
+ * Status:
+
+---
+
+
+o	As i am recently wheelchair bound, i would like to see a game with a casual mode so i do not feel like i am being tested
+
+ * Estimated Time:
+ * Acceptance Criteria 1:
+ * Status:
+
+---
+
+o	As a person with a short attention span i would like a mode that is fast paced and keeps me focused
+
+ * Estimated Time:
+ * Acceptance Criteria 1:
+ * Status:
+
+---
+
+o	As i am really into fitness, i would like the game to track my progress over multiple sessions
+
+ * Estimated Time:
+ * Acceptance Criteria 1:
+ * Status:
+
+---
+
+o	As i have previously played games, i would like the controls to be fairly easy to pick up and fairly standardised
+
+ * Estimated Time:
+ * Acceptance Criteria 1:
+ * Status:
+
+---
+
+o As a developer I would like to be able to test the game using a keyboard so that I am not dependent on a Kinect to test the game
+
+ * Estimated Time:
+ * Acceptance Criteria 1:
+ * Status:
+
+---
+
+
+
+	
