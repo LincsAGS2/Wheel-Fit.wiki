@@ -2,7 +2,7 @@ Welcome to the Wheel-Fit wiki!
 
 Blogs - 
 
-Ashley - [Link](ashleyblakehoodgames.wordpress.com/)
+Ashley - [Github Sucks](https://ashleyblakehoodgames.wordpress.com/)
 
 
 Personas -
