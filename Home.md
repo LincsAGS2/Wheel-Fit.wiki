@@ -2,7 +2,7 @@ Welcome to the Wheel-Fit wiki!
 
 Blogs - 
 
-Ashley - ashleyblakehoodgames.wordpress.com
+Ashley - [Link](ashleyblakehoodgames.wordpress.com/)
 
 
 Personas -
