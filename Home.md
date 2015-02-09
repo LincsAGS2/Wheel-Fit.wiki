@@ -1,5 +1,10 @@
 Welcome to the Wheel-Fit wiki!
 
+Blogs - 
+
+Ashley - ashleyblakehoodgames.wordpress.com
+
+
 Personas -
 
 1 - Steve is a 30 year old male "core" gamer he plays mainstream AAA titles, Call of Duty, Halo, WoW, Assassin's Creed, you name it, he's played it, on console or PC. He is physically able, has a regular office job, working 9-5, and spends his time hanging out with friends/colleagues at the pub, or online gaming.
