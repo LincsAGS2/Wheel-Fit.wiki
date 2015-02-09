@@ -2,6 +2,8 @@ Welcome to the Wheel-Fit wiki!
 
 Blogs - 
 
+Adam - [Link] (https://adamcane.com/blog/)
+
 Ashley - [Link](https://ashleyblakehoodgames.wordpress.com/)
 
 
