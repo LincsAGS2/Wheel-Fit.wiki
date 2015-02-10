@@ -570,6 +570,7 @@ As an individual with competitive friends a Score saving system is required in o
 As someone who loved to ski 3D models of other skiers would be great to include on the course as obstacles to increase realism.
  * Estimated Time: 4 hours
  * Acceptance Criteria: 500 - 750 polys
+ * Acceptance Criteria: textured so it is representative of real life counter-part
  * Status: Pending
 
 ---
@@ -577,75 +578,101 @@ As someone who loved to ski 3D models of other skiers would be great to include 
 As a health conscience person I want a Timer that recommends a player to rest so that there's no risk of me playing the game too long.
 
  * Estimated Time: 2 hours
+ * Acceptance Criteria: every hour of constant game play remind the player the importance of taking a break.
+ * Status: Pending
 
 ---
 
-As a gamer I want a Start Screen that increases visual appeal so the game is visually pleasing throughout.
+As a gamer I want a Start Screen that increases aesthetic appeal so the game is visually pleasing throughout.
 
  * Estimated Time: 2 hours
+ * Acceptance Criteria: splash screen including game title and start button
+ * Status: Pending
 
 ---
 
 As a wheelchair bound avid gamer Wheelchair controller input is needed so I can play.
 
  * Estimated Time: 4 hours
+ * Acceptance Criteria: correctly recognizes movement from wheelchair
+ * Acceptance Criteria: translates movement in the expected manner in each respective game mode
+ * Status: Pending
 
 ---
 
 As someone new to games testing is required during development for Skiing game mode so that it runs smoothly when played.
 
  * Estimated Time: 2 hours
+ * Acceptance Criteria: all game modes play as intended in GDD
+ * Status: Pending
 
 ---
 
 As someone new to games testing is required during development for menu system so that it runs smoothly when played.
 
  * Estimated Time: 2 hours
+ * Acceptance Criteria: all menu paths work as intended in GDD
+ * Status: Pending
 
 ---
 
 As someone who travels to skiing destinations regularly realistic or good representative 3D models of logs are needed to create a good environment for the game.
 
  * Estimated Time: 2 hours
+ * Acceptance Criteria: 3D model of log, relatively realistic or at least consistent with art style overall
+ * Acceptance Criteria: 250 polys
+ * Status: Pending
 
 ---
 
 As a gamer It is important for Water reaction animation for raft in rafting game mode to be included to create an immersive experience.
 
  * Estimated Time: 2 hours
-
+ * Acceptance Criteria: relatively realistic water effects
+ * Acceptance Criteria: relatively realistic water movement
+ * Status: Pending
 ---
 
 As a gamer It is important for 3D rock models to be included to create a realistic and immersive experience.
 
  * Estimated Time: 2 hours
-
+ * Acceptance Criteria: 3D rock model to fit art style 
+ * Acceptance Criteria: 100-250 polys
+ * Status: Pending
 ---
 
 As a gamer It is important for a 3D raft model to be included to create an immersive experience that fits the style of the game.
 
  * Estimated Time: 4 hours
-
+ * Acceptance Criteria: 3D model raft that is a suitable size for the wheelchair
+ * Acceptance Criteria: 1000 polys
+ * Status: Pending
 ---
 
 As a gamer that enjoys skiing an Animated avalanche effect that creates an obstacle would be a great feature as it creates challenge and interesting visuals.
 
  * Estimated Time: 4 hours
-
+ * Acceptance Criteria: animated 'avalanche' effect
+ * Acceptance Criteria: slow the player if collision
+ * Status: Pending
 ---
 
 As a gamer that enjoys skiing an Animated Mud Slide effect that blocks the river would be a great feature as it creates challenge and interesting visuals.
 
  * Estimated Time: 4 hours
-
+ * Acceptance Criteria: slow the player if collision
+ * Status: Pending
 ---
 
 As someone new to games testing is required during development for the Rafting game to ensure it runs smoothly when played
 
  * Estimated Time: 2 hours
-
+ * Acceptance Criteria: games play as intended in GDD
+ * Status: Pending
 ---
 
 As a developer User testing is required to ensure all possible ways of play are tested
 
  * Estimated Time: 4 hours
+ * Acceptance Criteria: game in general plays as intended throughout the GDD
+ * Status: Pending
