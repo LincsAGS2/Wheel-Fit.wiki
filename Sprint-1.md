@@ -81,7 +81,7 @@ As an avid gamer I want my inputs to be shown on screen through character animat
 
 ---
 
-Course Chunks
+As an active individual I want sections of the game to differ so it is less monotonous (four modules with pre-defined obstacle locations)
 
  * Estimated Time: 4 hours
  * Acceptance Criteria: 4 course game objects with predefined obstacle positions
@@ -91,7 +91,7 @@ Course Chunks
 
 ---
 
-Course Chunk Spawning
+As a regular gamer I would like random spawning of the game sections so each play through is different
 
  * Estimated Time: 2 hours
  * Acceptance Criteria: Random spawning of course chunks
@@ -102,7 +102,7 @@ Course Chunk Spawning
 
 ---
 
-Simple Scoring
+As a competitive gamer I want  some form of Simple Scoring that means I can challenge myself
 
  * Estimated Time: 2 hours
  * Acceptance Criteria: Timer that starts when the game begins and stops at the end of the course
@@ -111,7 +111,7 @@ Simple Scoring
 
 ---
 
-Menu Systems
+As I am new to gaming I want clear Menu Systems that easily allow navigation through the game
 
  * Estimated Time: 2 hours
  * Acceptance Criteria: Main menu with a Game mode button, high score button, options button and a quit button
@@ -120,7 +120,7 @@ Menu Systems
 
 ---
 
-In game HUD
+As a competitive person that is new to games I want an In game HUD to see details at all times.
 
  * Estimated Time: 4 hours
  * Acceptance Criteria: Shows Current Time
@@ -131,90 +131,130 @@ In game HUD
 
 ---
 
-Score saving system
+As an individual with competitive friends a Score saving system is required in order to challenge myself and others.
 
  * Estimated Time: 2 hours
+ * Acceptance Criteria: score correctly saves after a race is finished
+ * Acceptance Criteria: score correctly displays on leader/score board
+ * Status: Pending
 
 ---
 
-3D modeling of other skiers
+As someone who loved to ski 3D models of other skiers would be great to include on the course as obstacles to increase realism.
 
  * Estimated Time: 4 hours
+ * Acceptance Criteria: 500 - 750 polys
+ * Acceptance Criteria: textured so it is representative of real life counter-part
+ * Status: Pending
 
 ---
 
-Timer that recommends a player to rest
+As a health conscience person I want a Timer that recommends a player to rest so that there's no risk of me playing the game too long.
 
  * Estimated Time: 2 hours
+ * Acceptance Criteria: every hour of constant game play remind the player the importance of taking a break.
+ * Status: Pending
 
 ---
 
-Start Screen
+As a gamer I want a Start Screen that increases aesthetic appeal so the game is visually pleasing throughout.
 
  * Estimated Time: 2 hours
+ * Acceptance Criteria: splash screen including game title and start button
+ * Status: Pending
 
 ---
 
-Wheelchair controller input
+As a wheelchair bound avid gamer Wheelchair controller input is needed so I can play.
 
  * Estimated Time: 4 hours
+ * Acceptance Criteria: correctly recognizes movement from wheelchair
+ * Acceptance Criteria: translates movement in the expected manner in each respective game mode
+ * Status: Pending
 
 ---
 
-Skiing game mode testing
+As someone new to games testing is required during development for Skiing game mode so that it runs smoothly when played.
 
  * Estimated Time: 2 hours
+ * Acceptance Criteria: all game modes play as intended in GDD
+ * Status: Pending
 
 ---
 
-Menu system testing
+As someone new to games testing is required during development for menu system so that it runs smoothly when played.
 
  * Estimated Time: 2 hours
+ * Acceptance Criteria: all menu paths work as intended in GDD
+ * Status: Pending
 
 ---
 
-3D model of a log
+As someone who travels to skiing destinations regularly realistic or good representative 3D models of logs are needed to create a good environment for the game.
 
  * Estimated Time: 2 hours
+ * Acceptance Criteria: 3D model of log, relatively realistic or at least consistent with art style overall
+ * Acceptance Criteria: 250 polys
+ * Status: Pending
 
 ---
 
-Water reaction animation for raft in rafting game
+As a gamer It is important for Water reaction animation for raft in rafting game mode to be included to create an immersive experience.
 
  * Estimated Time: 2 hours
+ * Acceptance Criteria: relatively realistic water effects
+ * Acceptance Criteria: relatively realistic water movement
+ * Status: Pending
 
 ---
 
-3D model of Rock
+As a gamer It is important for 3D rock models to be included to create a realistic and immersive experience.
 
  * Estimated Time: 2 hours
+ * Acceptance Criteria: 3D rock model to fit art style 
+ * Acceptance Criteria: 100-250 polys
+ * Status: Pending
 
 ---
 
-3D model of inflatable raft
+As a gamer It is important for a 3D raft model to be included to create an immersive experience that fits the style of the game.
 
  * Estimated Time: 4 hours
+ * Acceptance Criteria: 3D model raft that is a suitable size for the wheelchair
+ * Acceptance Criteria: 1000 polys
+ * Status: Pending
 
 ---
 
-Animated avalanche effect that creates an obstacle
+As a gamer that enjoys skiing an Animated avalanche effect that creates an obstacle would be a great feature as it creates challenge and interesting visuals.
 
  * Estimated Time: 4 hours
+ * Acceptance Criteria: animated 'avalanche' effect
+ * Acceptance Criteria: slow the player if collision
+ * Status: Pending
 
 ---
 
-Animated Mud Slide effect that blocks the river
+As a gamer that enjoys skiing an Animated Mud Slide effect that blocks the river would be a great feature as it creates challenge and interesting visuals.
 
  * Estimated Time: 4 hours
+ * Acceptance Criteria: slow the player if collision
+ * Status: Pending
 
 ---
 
-Rafting game testing
+As someone new to games testing is required during development for the Rafting game to ensure it runs smoothly when played
 
  * Estimated Time: 2 hours
+ * Acceptance Criteria: games play as intended in GDD
+ * Status: Pending
 
 ---
 
-User testing
+As a developer User testing is required to ensure all possible ways of play are tested
 
  * Estimated Time: 4 hours
+ * Acceptance Criteria: game in general plays as intended throughout the GDD
+ * Status: Pending
+
+---
