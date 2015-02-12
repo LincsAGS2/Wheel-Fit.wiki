@@ -17,15 +17,6 @@ https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet
 
 ---
 
-o	As a PE teacher I would like a dodgeball game mode so people who use wheelchairs can play physical activities
-
- * Estimated Time:
- * Acceptance Criteria 1:
- * Status: 
-
-
----
-
 Ready Stories
 ---
 ---
@@ -698,3 +689,16 @@ o	As i have previously played games, i would like the controls to be fairly easy
 
 ---
 
+Need Classifying
+---
+---
+
+
+o	As a PE teacher I would like a dodgeball game mode so people who use wheelchairs can play physical activities
+
+ * Estimated Time:
+ * Acceptance Criteria 1:
+ * Status: 
+
+
+---
