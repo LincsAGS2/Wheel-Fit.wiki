@@ -7,10 +7,10 @@ All updates to the wiki relating to the current week's work should be complete b
 ---
 ######Sprint 1 (obviously you need to use your own team's values here!)
 
-* Week 0 - 120 <-- i.e. beginning of the sprint, no work done yet, 120 hours of work remaining
-* Week 1 - 80
-* Week 2 - 40
-* Week 3 - 0 <-- i.e. out of the initial 120 hours, nothing is left to do for this sprint
+* Week 0 - 80 <-- i.e. beginning of the sprint, no work done yet, 120 hours of work remaining
+* Week 1 - 64
+* Week 2 - 64
+* Week 3 - 64 
 <br>(if there is work left at the end of the sprint, this will need to be discussed at the retrospective)
 
 Note: Do not be tempted to move any stories into the next sprint before they have been discussed at the retrospective.
