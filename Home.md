@@ -4,6 +4,8 @@ Blogs -
 
 Adam - [Link] (https://adamcane.com/blog/)
 
+Andrew - [Link](http://deathridgegames.blogspot.co.uk/)
+
 Ashley - [Link](https://ashleyblakehoodgames.wordpress.com/)
 
 Luke - [Link](https://lukewoodward10240738.wordpress.com/)
