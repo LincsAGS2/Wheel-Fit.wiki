@@ -32,13 +32,6 @@ As a gamer I would like an intuitive and easy to use control system that allows 
 
 ---
 
-Assets - other skiers, slalom gate, trees, snow drift, avalanche from the side, scenery, character model?
-Mechanics - Linking left and right input to the left and right movement of the character, collisions with obstacles, game over on obstacle hit, random spawning of obstacles to create the course.
-Scoring and saving scores - way to view your highest scores per game
-Really Simple menu with play obstacle course, high scores and quits buttons
-
----
-
 As a paralysed skier I want slalom obstacles that look like the ones from a real ski slope so that the environment is as immersive as possible.
 
  * Estimated Time: 2 hours
@@ -155,6 +148,7 @@ As an individual with competitive friends a Score saving system is required in o
 ---
 
 As someone who loved to ski 3D models of other skiers would be great to include on the course as obstacles to increase realism.
+
  * Estimated Time: 4 hours
  * Acceptance Criteria: 500 - 750 polys
  * Acceptance Criteria: textured so it is representative of real life counter-part
