@@ -18,7 +18,7 @@ As a gamer I would like an intuitive and easy to use control system that allows 
  * Acceptance Criteria 2: On-screen representation of movement
  * Acceptance Criteria 3: Realistic representation of chair rotation angles
  * Acceptance Criteria 4: Evidence of feedback and interaction with the game
- * Status: \<Ashley\>
+ * Status: \<Accepted\>
 
 ---
 
@@ -27,7 +27,7 @@ As a paralysed skier I want slalom obstacles that look like the ones from a real
  * Estimated Time: 2 hours
  * Acceptance Criteria: 3D model of a slalom gate
  * Acceptance Criteria: Textured model of a slalom gate
- * Status: \<Reece\>
+ * Status: \<Accepted\>
 
 ---
 
@@ -37,7 +37,7 @@ As a wheelchair user I want a character model that represents myself so that I c
  * Acceptance Criteria: 3D model of a wheelchair on skis
  * Acceptance Criteria: Textured model of a wheelchair on skis
  * Acceptance Criteria: Max 1000 polys - Aim for 750
- * Status: \<Adam\>
+ * Status: \<Accepted\>
 
 ---
 
@@ -57,7 +57,7 @@ As a skier I want snowdrifts that provide a challenging obstacle on the course s
  * Acceptance Criteria: 3D model of a snowdrift
  * Acceptance Criteria: Textured model of a snowdrift
  * Acceptance Criteria: Max 100 polys
- * Status: \<Reece\>
+ * Status: \<Accepted\>
 
 ---
 
@@ -67,7 +67,7 @@ As a core gamer I want collisions between my character and the obstacles so that
  * Acceptance Criteria: Collisions shapes on obstacles
  * Acceptance Criteria: Collision feedback to console
  * Acceptance Criteria: Event handler that returns a collision event
- * Status: Pending
+ * Status: \<Ashely\>
 
 ---
 
@@ -77,7 +77,7 @@ As an avid gamer I want my inputs to be shown on screen through character animat
  * Acceptance Criteria: Animated player avatar that moves along with the users chair
  * Acceptance Criteria: Universal interface for use with any control system
  * Acceptance Criteria: Angle set with a value between 1 and -1, 0 is center point
- * Status: \<Adam\>
+ * Status: \<Accepted\>
 
 ---
 
@@ -87,7 +87,7 @@ As an active individual I want sections of the game to differ so it is less mono
  * Acceptance Criteria: 4 course game objects with predefined obstacle positions
  * Acceptance Criteria: Prefab versions of each of the chunks
  * Acceptance Criteria: Each chunk edge lines up with every other chunk edge
- * Status: \<Andrew\> 
+ * Status: \<Accepted\> 
 
 ---
 
@@ -98,7 +98,7 @@ As a regular gamer I would like random spawning of the game sections so each pla
  * Acceptance Criteria: Chunks delete themselves when they go out of view
  * Acceptance Criteria: Game objects are reused when a chunk is deleted rather than being destroyed
  * Acceptance Criteria: Function to set the number of chunks that spawn to make a course
- * Status: \<Andrew\>
+ * Status: \<Ashely\>
 
 ---
 
@@ -107,7 +107,7 @@ As a competitive gamer I want  some form of Simple Scoring that means I can chal
  * Estimated Time: 2 hours
  * Acceptance Criteria: Timer that starts when the game begins and stops at the end of the course
  * Acceptance Criteria: Reports time when the player reaches the end of the course
- * Status: Pending
+ * Status: \<Ashley\>
 
 ---
 
@@ -143,9 +143,9 @@ As an individual with competitive friends a Score saving system is required in o
 As someone who loved to ski 3D models of other skiers would be great to include on the course as obstacles to increase realism.
 
  * Estimated Time: 4 hours
- * Acceptance Criteria: 500 - 750 polys
+ * Acceptance Criteria: 500 - 1000 polys
  * Acceptance Criteria: textured so it is representative of real life counter-part
- * Status: Pending
+ * Status: \<Adam\>
 
 ---
 
@@ -153,7 +153,7 @@ As a health conscience person I want a Timer that recommends a player to rest so
 
  * Estimated Time: 2 hours
  * Acceptance Criteria: every hour of constant game play remind the player the importance of taking a break.
- * Status: Pending
+ * Status: \<Andrew\>
 
 ---
 
@@ -161,7 +161,7 @@ As a gamer I want a Start Screen that increases aesthetic appeal so the game is 
 
  * Estimated Time: 2 hours
  * Acceptance Criteria: splash screen including game title and start button
- * Status: Pending
+ * Status: \<Luke\>
 
 ---
 
@@ -195,7 +195,7 @@ As someone who travels to skiing destinations regularly realistic or good repres
  * Estimated Time: 2 hours
  * Acceptance Criteria: 3D model of log, relatively realistic or at least consistent with art style overall
  * Acceptance Criteria: 250 polys
- * Status: Pending
+ * Status: \<Reece\>
 
 ---
 
@@ -213,7 +213,7 @@ As a gamer It is important for 3D rock models to be included to create a realist
  * Estimated Time: 2 hours
  * Acceptance Criteria: 3D rock model to fit art style 
  * Acceptance Criteria: 100-250 polys
- * Status: Pending
+ * Status: \<Reece\>
 
 ---
 
@@ -235,7 +235,7 @@ As a gamer that enjoys skiing an Animated avalanche effect that creates an obsta
 
 ---
 
-As a gamer that enjoys skiing an Animated Mud Slide effect that blocks the river would be a great feature as it creates challenge and interesting visuals.
+As a gamer that enjoys rafting an Animated Mud Slide effect that blocks the river would be a great feature as it creates challenge and interesting visuals.
 
  * Estimated Time: 4 hours
  * Acceptance Criteria: slow the player if collision
@@ -258,3 +258,70 @@ As a developer User testing is required to ensure all possible ways of play are 
  * Status: Pending
 
 ---
+
+* Estimated Time: 2 hours
+* Acceptance Criteria: 4 different swooshing sounds
+* Acceptance Criteria: Make into .Wav File
+* Acceptance Criteria: Make sure the sound quality is clean/clear
+* Status: 
+
+---
+
+* Estimated Time: 2 hours
+* Acceptance Criteria: 4 different Collision sounds relating to objects
+* Acceptance Criteria: Make into .Wav File
+* Acceptance Criteria: Make sure the sound quality is clean/clear
+* Status: \<Reece\>
+
+---
+
+* Estimated Time: 2 hours
+* Acceptance Criteria: Background music for skiing game mode
+* Acceptance Criteria: Make sure the sound quality is clean/clear
+* Status: \<Andrew\>
+
+---
+
+* Estimated Time: 2 hours
+* Acceptance Criteria: Background music for main menu mode
+* Acceptance Criteria: Make sure the sound quality is clean/clear
+* Status: 
+
+---
+
+* Estimated Time: 2 hours
+* Acceptance Criteria: Avalanche sounds for skiing game mode
+* Acceptance Criteria: Make into .Wav File
+* Acceptance Criteria: Make sure the sound quality is clean/clear
+* Status: 
+
+---
+
+* Estimated Time: 2 hours
+* Acceptance Criteria: ambiance/background sounds for skiing game mode
+* Acceptance Criteria: Make into .Wav File
+* Acceptance Criteria: Make sure the sound quality is clean/clear
+* Status: 
+
+---
+
+* Estimated Time: 2 hours
+* Acceptance Criteria: Main menu feedback sounds.
+* Acceptance Criteria: Make into .Wav File
+* Acceptance Criteria: Make sure the sound quality is clean/clear
+* Status: \<Adam\>
+
+---
+
+* Estimated Time: 2 hours
+* Acceptance Criteria: End game music
+* Acceptance Criteria: Make sure the sound quality is clean/clear
+* Status: 
+
+---
+
+* Estimated Time: 2 hours
+* Acceptance Criteria: Sound plays at the right time
+* Acceptance Criteria: Sound levels are correct
+* Acceptance Criteria: Make sure the sound quality is clean/clear
+* Status: 
