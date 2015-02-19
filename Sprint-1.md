@@ -46,7 +46,7 @@ As Ann I want pine trees lining the course so that it looks like a real ski slop
  * Estimated Time: 2 hours
  * Acceptance Criteria: 3D model of a pine tree
  * Acceptance Criteria: Max 100 polys - aim for 50
- * Status: \<Reece\>
+ * Status: \<Accepted\>
 
 ---
 
@@ -66,7 +66,7 @@ As Steve I want collisions between the obstacles and I so that the game behaves 
  * Acceptance Criteria: Collisions shapes on obstacles
  * Acceptance Criteria: Collision feedback to console
  * Acceptance Criteria: Event handler that returns a collision event
- * Status: \<Ashely\>
+ * Status: \<Accepted\>
 
 ---
 
@@ -97,7 +97,7 @@ As Steve I would like random spawning of the game sections so each play through 
  * Acceptance Criteria: Chunks delete themselves when they go out of view
  * Acceptance Criteria: Game objects are reused when a chunk is deleted rather than being destroyed
  * Acceptance Criteria: Function to set the number of chunks that spawn to make a course
- * Status: \<Ashely\>
+ * Status: \<Accepted\>
 
 ---
 
@@ -106,7 +106,7 @@ As Steve I want some form of Simple Scoring that means I can challenge myself
  * Estimated Time: 2 hours
  * Acceptance Criteria: Timer that starts when the game begins and stops at the end of the course
  * Acceptance Criteria: Reports time when the player reaches the end of the course
- * Status: \<Ashley\>
+ * Status: \<Accepted\>
 
 ---
 
@@ -142,9 +142,9 @@ As Steve a Score saving system would be great so I can challenge myself and othe
 As Emma 3D models of other skiers would be great to include on the course as obstacles to increase realism.
 
  * Estimated Time: 4 hours
- * Acceptance Criteria: 500 - 1000 polys
+ * Acceptance Criteria: 500 - 2000 polys
  * Acceptance Criteria: textured so it is representative of real life counter-part
- * Status: \<Adam\>
+ * Status: \<Accepted\>
 
 ---
 
@@ -152,7 +152,7 @@ As Ann I want a Timer that recommends a player to rest so that there's no risk o
 
  * Estimated Time: 2 hours
  * Acceptance Criteria: every hour of constant game play remind the player the importance of taking a break.
- * Status: \<Andrew\>
+ * Status: \<Accepted\>
 
 ---
 
@@ -195,7 +195,7 @@ As Steve I want 3D models of logs to create a good environment for the game.
  * Estimated Time: 2 hours
  * Acceptance Criteria: 3D model of log, relatively realistic or at least consistent with art style overall
  * Acceptance Criteria: 250 polys
- * Status: \<Reece\>
+ * Status: \<Accepted\>
 
 ---
 
@@ -213,7 +213,7 @@ As Steve I want 3D rock models to be included to create an immersive experience 
  * Estimated Time: 2 hours
  * Acceptance Criteria: 3D rock model to fit art style 
  * Acceptance Criteria: 100-250 polys
- * Status: \<Reece\>
+ * Status: \<Accepted\>
 
 ---
 
@@ -265,7 +265,7 @@ As Emma I want to know that I have moved in the game with more than just a visua
 * Acceptance Criteria: 4 different swooshing sounds
 * Acceptance Criteria: Make into .Wav File
 * Acceptance Criteria: Make sure the sound quality is clean/clear
-* Status: 
+* Status: Pending
 
 ---
 
@@ -275,7 +275,7 @@ As Steve I want some feedback for when I hit an object so I know I've hit someth
 * Acceptance Criteria: 4 different Collision sounds relating to objects
 * Acceptance Criteria: Make into .Wav File
 * Acceptance Criteria: Make sure the sound quality is clean/clear
-* Status: \<Reece\>
+* Status: \<Accepted\>
 
 ---
 
@@ -284,7 +284,7 @@ As Emma I would like music playing while Skiing so I have some nice music to wor
 * Estimated Time: 2 hours
 * Acceptance Criteria: Background music for skiing game mode
 * Acceptance Criteria: Make sure the sound quality is clean/clear
-* Status: \<Andrew\>
+* Status: \<Accepted\>
 
 ---
 
@@ -293,7 +293,7 @@ As Ann I want some nice music to help me relax when I start to play this game
 * Estimated Time: 2 hours
 * Acceptance Criteria: Background music for main menu mode
 * Acceptance Criteria: Make sure the sound quality is clean/clear
-* Status: 
+* Status: Pending
 
 ---
 
@@ -303,7 +303,7 @@ As Emma I want a a kind of warning for when an avalanche coming towards me so I 
 * Acceptance Criteria: Avalanche sounds for skiing game mode
 * Acceptance Criteria: Make into .Wav File
 * Acceptance Criteria: Make sure the sound quality is clean/clear
-* Status: 
+* Status: Pending
 
 ---
 As Steve I want some background sounds playing (like birds singing) so I feel like i'm outside
@@ -312,7 +312,7 @@ As Steve I want some background sounds playing (like birds singing) so I feel li
 * Acceptance Criteria: ambiance/background sounds for skiing game mode
 * Acceptance Criteria: Make into .Wav File
 * Acceptance Criteria: Make sure the sound quality is clean/clear
-* Status: 
+* Status: Pending
 
 ---
 
@@ -321,7 +321,7 @@ Steve is a passionate gamer and wants sound feedback when making selections in t
 * Acceptance Criteria: Main menu feedback sounds.
 * Acceptance Criteria: Make into .Wav File
 * Acceptance Criteria: Make sure the sound quality is clean/clear
-* Status: \<Adam\>
+* Status: \<Accepted\>
 
 ---
 
@@ -330,7 +330,7 @@ As Ann I want nice music at the end of the game session so I know the game is fi
 * Estimated Time: 2 hours
 * Acceptance Criteria: End game music
 * Acceptance Criteria: Make sure the sound quality is clean/clear
-* Status: 
+* Status: Pending
 
 ---
 
@@ -340,4 +340,4 @@ As Steve I want the sounds of the game to fit perfectly in the game so I feel li
 * Acceptance Criteria: Sound plays at the right time
 * Acceptance Criteria: Sound levels are correct
 * Acceptance Criteria: Make sure the sound quality is clean/clear
-* Status: 
+* Status: Pending
