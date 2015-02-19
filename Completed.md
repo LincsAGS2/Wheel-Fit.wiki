@@ -6,7 +6,7 @@ Only the Scrum Master should edit this page.
 
 ---
 
-As a gamer I would like an intuitive and easy to use control system that allows me to pick up the game and play whenever I want
+As Steve I would like an easy to use control system that allows me to pick up the game and play whenever I want
 
     Estimated Time: 4 hours
     Acceptance Criteria 1: Detects left and right chair rotation
@@ -17,7 +17,7 @@ As a gamer I would like an intuitive and easy to use control system that allows 
 
 ---
 
-As a paralysed skier I want slalom obstacles that look like the ones from a real ski slope so that the environment is as immersive as possible.
+As Emma I want slalom obstacles that look like the ones from a real ski slope so that the environment is as immersive as possible
 
  * Estimated Time: 2 hours
  * Acceptance Criteria: 3D model of a slalom gate
@@ -26,7 +26,7 @@ As a paralysed skier I want slalom obstacles that look like the ones from a real
 
 ---
 
-As a wheelchair user I want a character model that represents myself so that I can relate to it better while playing the game.
+As Steve I want a character model that represents myself so that I can relate to it better while playing the game.
 
  * Estimated Time: 4 hours
  * Acceptance Criteria: 3D model of a wheelchair on skis
@@ -36,7 +36,7 @@ As a wheelchair user I want a character model that represents myself so that I c
 
 ---
 
-As a skier I want snowdrifts that provide a challenging obstacle on the course so that the course is challenging
+As Emma I want snowdrifts that provide a challenging obstacle on the course so that the course is challenging
 
  * Estimated Time: 2 hours
  * Acceptance Criteria: 3D model of a snowdrift
@@ -46,7 +46,7 @@ As a skier I want snowdrifts that provide a challenging obstacle on the course s
 
 ---
 
-As an avid gamer I want my inputs to be shown on screen through character animations so that the game is more immersive
+As Steve I want my inputs to be shown on screen through character animations so that the game is more immersive
 
  * Estimated Time: 2 hours
  * Acceptance Criteria: Animated player avatar that moves along with the users chair
@@ -56,12 +56,114 @@ As an avid gamer I want my inputs to be shown on screen through character animat
 
 ---
 
-As an active individual I want sections of the game to differ so it is less monotonous (four modules with pre-defined obstacle locations)
+As Emma I want sections of the game to differ so it is less monotonous
 
  * Estimated Time: 4 hours
  * Acceptance Criteria: 4 course game objects with predefined obstacle positions
  * Acceptance Criteria: Prefab versions of each of the chunks
  * Acceptance Criteria: Each chunk edge lines up with every other chunk edge
  * Status: \<Accepted\> 
+
+---
+
+As Ann I want pine trees lining the course so that it looks like a real ski slope
+
+ * Estimated Time: 2 hours
+ * Acceptance Criteria: 3D model of a pine tree
+ * Acceptance Criteria: Max 100 polys - aim for 50
+ * Status: \<Accepted\>
+
+---
+
+As Steve I would like random spawning of the game sections so each play through is different
+
+ * Estimated Time: 2 hours
+ * Acceptance Criteria: Random spawning of course chunks
+ * Acceptance Criteria: Chunks delete themselves when they go out of view
+ * Acceptance Criteria: Game objects are reused when a chunk is deleted rather than being destroyed
+ * Acceptance Criteria: Function to set the number of chunks that spawn to make a course
+ * Status: \<Accepted\>
+
+---
+
+As Steve I want some form of Simple Scoring that means I can challenge myself
+
+ * Estimated Time: 2 hours
+ * Acceptance Criteria: Timer that starts when the game begins and stops at the end of the course
+ * Acceptance Criteria: Reports time when the player reaches the end of the course
+ * Status: \<Accepted\>
+
+---
+
+As Emma 3D models of other skiers would be great to include on the course as obstacles to increase realism.
+
+ * Estimated Time: 4 hours
+ * Acceptance Criteria: 500 - 2000 polys
+ * Acceptance Criteria: textured so it is representative of real life counter-part
+ * Status: \<Accepted\>
+
+---
+
+As Ann I want a Timer that recommends a player to rest so that there's no risk of me playing the game too long.
+
+ * Estimated Time: 2 hours
+ * Acceptance Criteria: every hour of constant game play remind the player the importance of taking a break.
+ * Status: \<Accepted\>
+
+---
+
+As Steve I want 3D models of logs to create a good environment for the game.
+
+ * Estimated Time: 2 hours
+ * Acceptance Criteria: 3D model of log, relatively realistic or at least consistent with art style overall
+ * Acceptance Criteria: 250 polys
+ * Status: \<Accepted\>
+
+---
+
+As Steve I want 3D rock models to be included to create an immersive experience for me.
+
+ * Estimated Time: 2 hours
+ * Acceptance Criteria: 3D rock model to fit art style 
+ * Acceptance Criteria: 100-250 polys
+ * Status: \<Accepted\>
+
+---
+
+As Steve I want some feedback for when I hit an object so I know I've hit something and something has happened
+
+* Estimated Time: 2 hours
+* Acceptance Criteria: 4 different Collision sounds relating to objects
+* Acceptance Criteria: Make into .Wav File
+* Acceptance Criteria: Make sure the sound quality is clean/clear
+* Status: \<Accepted\>
+
+---
+
+As Emma I would like music playing while Skiing so I have some nice music to work out to 
+
+* Estimated Time: 2 hours
+* Acceptance Criteria: Background music for skiing game mode
+* Acceptance Criteria: Make sure the sound quality is clean/clear
+* Status: \<Accepted\>
+
+---
+
+Steve is a passionate gamer and wants sound feedback when making selections in the game to make it immersive .
+* Estimated Time: 2 hours
+* Acceptance Criteria: Main menu feedback sounds.
+* Acceptance Criteria: Make into .Wav File
+* Acceptance Criteria: Make sure the sound quality is clean/clear
+* Status: \<Accepted\>
+
+---
+
+As Steve I want collisions between the obstacles and I so that the game behaves as true to life as possible
+
+ * Estimated Time: 2 hours
+ * Acceptance Criteria: Collisions shapes on obstacles
+ * Acceptance Criteria: Collision feedback to console
+ * Acceptance Criteria: Event handler that returns a collision event
+ * Status: \<Accepted\>
 
 ---
