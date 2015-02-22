@@ -7,9 +7,9 @@ All updates to the wiki relating to the current week's work should be complete b
 ---
 ######Sprint 1 (obviously you need to use your own team's values here!)
 
-* Week 0 - 80 <-- i.e. beginning of the sprint, no work done yet, 120 hours of work remaining
-* Week 1 - 64
-* Week 2 - 64
+* Week 0 - 84 (10 hours per person - lecture(2) & meeting(2) = 6 hours of work per person. 6 * group members(5) = 30 * num weeks(3) = 90. 90 - scum master time (2*num of weeks(3) = 6) 90 - 6 = 84 ) <-- i.e. beginning of the sprint, no work done yet, 120 hours of work remaining
+* Week 1 - 66 (84 - 18 hours of work = 66)
+* Week 2 - 42 (66 - 24 hours of work = 42)
 * Week 3 - 64 
 <br>(if there is work left at the end of the sprint, this will need to be discussed at the retrospective)
 
