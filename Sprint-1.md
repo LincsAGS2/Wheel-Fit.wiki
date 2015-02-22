@@ -110,35 +110,6 @@ As Steve I want some form of Simple Scoring that means I can challenge myself
 
 ---
 
-As Ann I want clear Menu Systems that easily allow navigation through the game
-
- * Estimated Time: 2 hours
- * Acceptance Criteria: Main menu with a Game mode button, high score button, options button and a quit button
- * Acceptance Criteria: Game mode menu with all the available game mode button
- * Status: \<Luke\>
-
----
-
-As Steve I want an In game HUD to see details at all times.
-
- * Estimated Time: 4 hours
- * Acceptance Criteria: Shows Current Time
- * Acceptance Criteria: Shows distance remaining in chunks
- * Acceptance Criteria: Shows speed
- * Acceptance Criteria: Scales properly with screen resolutions
- * Status: \<Luke\>
-
----
-
-As Steve a Score saving system would be great so I can challenge myself and others.
-
- * Estimated Time: 2 hours
- * Acceptance Criteria: score correctly saves after a race is finished
- * Acceptance Criteria: score correctly displays on leader/score board
- * Status: Pending
-
----
-
 As Emma 3D models of other skiers would be great to include on the course as obstacles to increase realism.
 
  * Estimated Time: 4 hours
@@ -156,10 +127,81 @@ As Ann I want a Timer that recommends a player to rest so that there's no risk o
 
 ---
 
+
+
+As Steve I want 3D models of logs to create a good environment for the game.
+
+ * Estimated Time: 2 hours
+ * Acceptance Criteria: 3D model of log, relatively realistic or at least consistent with art style overall
+ * Acceptance Criteria: 250 polys
+ * Status: \<Accepted\>
+
+---
+
+As Steve I want 3D rock models to be included to create an immersive experience for me.
+
+ * Estimated Time: 2 hours
+ * Acceptance Criteria: 3D rock model to fit art style 
+ * Acceptance Criteria: 100-250 polys
+ * Status: \<Accepted\>
+
+---
+
+
+As Steve I want some feedback for when I hit an object so I know I've hit something and something has happened
+
+* Estimated Time: 2 hours
+* Acceptance Criteria: 4 different Collision sounds relating to objects
+* Acceptance Criteria: Make into .Wav File
+* Acceptance Criteria: Make sure the sound quality is clean/clear
+* Status: \<Accepted\>
+
+---
+
+
+As Emma I would like music playing while Skiing so I have some nice music to work out to 
+
+* Estimated Time: 2 hours
+* Acceptance Criteria: Background music for skiing game mode
+* Acceptance Criteria: Make sure the sound quality is clean/clear
+* Status: \<Accepted\>
+
+---
+
+
+Steve is a passionate gamer and wants sound feedback when making selections in the game to make it immersive .
+* Estimated Time: 2 hours
+* Acceptance Criteria: Main menu feedback sounds.
+* Acceptance Criteria: Make into .Wav File
+* Acceptance Criteria: Make sure the sound quality is clean/clear
+* Status: \<Accepted\>
+
+---
+
 As Ann I want a Start Screen that increases aesthetic appeal so the game is visually pleasing throughout.
 
  * Estimated Time: 2 hours
  * Acceptance Criteria: splash screen including game title and start button
+ * Status: \<Luke\>
+
+---
+
+As Ann I want clear Menu Systems that easily allow navigation through the game
+
+ * Estimated Time: 2 hours
+ * Acceptance Criteria: Main menu with a Game mode button, high score button, options button and a quit button
+ * Acceptance Criteria: Game mode menu with all the available game mode button
+ * Status: \<Luke\>
+
+---
+
+As Steve I want an In game HUD to see details at all times.
+
+ * Estimated Time: 4 hours
+ * Acceptance Criteria: Shows Current Time
+ * Acceptance Criteria: Shows distance remaining in chunks
+ * Acceptance Criteria: Shows speed
+ * Acceptance Criteria: Scales properly with screen resolutions
  * Status: \<Luke\>
 
 ---
@@ -190,12 +232,12 @@ As Steve I do NOT want any bugs in the Rafting game to ensure it runs smoothly w
 
 ---
 
-As Steve I want 3D models of logs to create a good environment for the game.
+As Steve a Score saving system would be great so I can challenge myself and others.
 
  * Estimated Time: 2 hours
- * Acceptance Criteria: 3D model of log, relatively realistic or at least consistent with art style overall
- * Acceptance Criteria: 250 polys
- * Status: \<Accepted\>
+ * Acceptance Criteria: score correctly saves after a race is finished
+ * Acceptance Criteria: score correctly displays on leader/score board
+ * Status: Pending
 
 ---
 
@@ -205,15 +247,6 @@ As Emma I really want nice Water reaction animation for raft in rafting game mod
  * Acceptance Criteria: relatively realistic water effects
  * Acceptance Criteria: relatively realistic water movement
  * Status: Pending
-
----
-
-As Steve I want 3D rock models to be included to create an immersive experience for me.
-
- * Estimated Time: 2 hours
- * Acceptance Criteria: 3D rock model to fit art style 
- * Acceptance Criteria: 100-250 polys
- * Status: \<Accepted\>
 
 ---
 
@@ -269,25 +302,6 @@ As Emma I want to know that I have moved in the game with more than just a visua
 
 ---
 
-As Steve I want some feedback for when I hit an object so I know I've hit something and something has happened
-
-* Estimated Time: 2 hours
-* Acceptance Criteria: 4 different Collision sounds relating to objects
-* Acceptance Criteria: Make into .Wav File
-* Acceptance Criteria: Make sure the sound quality is clean/clear
-* Status: \<Accepted\>
-
----
-
-As Emma I would like music playing while Skiing so I have some nice music to work out to 
-
-* Estimated Time: 2 hours
-* Acceptance Criteria: Background music for skiing game mode
-* Acceptance Criteria: Make sure the sound quality is clean/clear
-* Status: \<Accepted\>
-
----
-
 As Ann I want some nice music to help me relax when I start to play this game
 
 * Estimated Time: 2 hours
@@ -316,14 +330,6 @@ As Steve I want some background sounds playing (like birds singing) so I feel li
 
 ---
 
-Steve is a passionate gamer and wants sound feedback when making selections in the game to make it immersive .
-* Estimated Time: 2 hours
-* Acceptance Criteria: Main menu feedback sounds.
-* Acceptance Criteria: Make into .Wav File
-* Acceptance Criteria: Make sure the sound quality is clean/clear
-* Status: \<Accepted\>
-
----
 
 As Ann I want nice music at the end of the game session so I know the game is finished
 
