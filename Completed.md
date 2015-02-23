@@ -167,3 +167,31 @@ As Steve I want collisions between the obstacles and I so that the game behaves 
  * Status: \<Accepted\>
 
 ---
+
+As Ann I want a Start Screen that increases aesthetic appeal so the game is visually pleasing throughout.
+
+ * Estimated Time: 2 hours
+ * Acceptance Criteria: splash screen including game title and start button
+ * Status: \<Accepted\>
+
+---
+
+As Ann I want clear Menu Systems that easily allow navigation through the game
+
+ * Estimated Time: 2 hours
+ * Acceptance Criteria: Main menu with a Game mode button, high score button, options button and a quit button
+ * Acceptance Criteria: Game mode menu with all the available game mode button
+ * Status: \<Accepted\>
+
+---
+
+As Steve I want an In game HUD to see details at all times.
+
+ * Estimated Time: 4 hours
+ * Acceptance Criteria: Shows Current Time
+ * Acceptance Criteria: Shows distance remaining in chunks
+ * Acceptance Criteria: Shows speed
+ * Acceptance Criteria: Scales properly with screen resolutions
+ * Status: \<Accepted\>
+
+---
