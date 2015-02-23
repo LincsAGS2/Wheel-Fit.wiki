@@ -182,7 +182,7 @@ As Ann I want a Start Screen that increases aesthetic appeal so the game is visu
 
  * Estimated Time: 2 hours
  * Acceptance Criteria: splash screen including game title and start button
- * Status: \<Luke\>
+ * Status: \<Accepted\>
 
 ---
 
@@ -191,7 +191,7 @@ As Ann I want clear Menu Systems that easily allow navigation through the game
  * Estimated Time: 2 hours
  * Acceptance Criteria: Main menu with a Game mode button, high score button, options button and a quit button
  * Acceptance Criteria: Game mode menu with all the available game mode button
- * Status: \<Luke\>
+ * Status: \<Accepted\>
 
 ---
 
@@ -202,7 +202,7 @@ As Steve I want an In game HUD to see details at all times.
  * Acceptance Criteria: Shows distance remaining in chunks
  * Acceptance Criteria: Shows speed
  * Acceptance Criteria: Scales properly with screen resolutions
- * Status: \<Luke\>
+ * Status: \<Accepted\>
 
 ---
 
@@ -211,7 +211,7 @@ As Emma I want Wheelchair controller input so I can play.
  * Estimated Time: 4 hours
  * Acceptance Criteria: correctly recognizes movement from wheelchair
  * Acceptance Criteria: translates movement in the expected manner in each respective game mode
- * Status: Pending
+ * Status: \<Ashley\>
 
 ---
 
@@ -237,7 +237,7 @@ As Steve a Score saving system would be great so I can challenge myself and othe
  * Estimated Time: 2 hours
  * Acceptance Criteria: score correctly saves after a race is finished
  * Acceptance Criteria: score correctly displays on leader/score board
- * Status: Pending
+ * Status: \<Ashley\>
 
 ---
 
@@ -264,7 +264,7 @@ As Steve I want Animated avalanches that block me so I have interesting obstacle
  * Estimated Time: 4 hours
  * Acceptance Criteria: animated 'avalanche' effect
  * Acceptance Criteria: slow the player if collision
- * Status: Pending
+ * Status: \<Adam\>
 
 ---
 
@@ -298,7 +298,7 @@ As Emma I want to know that I have moved in the game with more than just a visua
 * Acceptance Criteria: 4 different swooshing sounds
 * Acceptance Criteria: Make into .Wav File
 * Acceptance Criteria: Make sure the sound quality is clean/clear
-* Status: Pending
+* Status: \<Reece\>
 
 ---
 
@@ -307,7 +307,7 @@ As Ann I want some nice music to help me relax when I start to play this game
 * Estimated Time: 2 hours
 * Acceptance Criteria: Background music for main menu mode
 * Acceptance Criteria: Make sure the sound quality is clean/clear
-* Status: Pending
+* Status: \<Andrew\>
 
 ---
 
@@ -317,16 +317,17 @@ As Emma I want a a kind of warning for when an avalanche coming towards me so I 
 * Acceptance Criteria: Avalanche sounds for skiing game mode
 * Acceptance Criteria: Make into .Wav File
 * Acceptance Criteria: Make sure the sound quality is clean/clear
-* Status: Pending
+* Acceptance Criteria: Klaxon and Rumbling sounds 
+* Status: \<Adam\>
 
 ---
-As Steve I want some background sounds playing (like birds singing) so I feel like i'm outside
+As Steve I want some background sounds playing (like birds singing) so I feel like I'm outside
 
 * Estimated Time: 2 hours
 * Acceptance Criteria: ambiance/background sounds for skiing game mode
 * Acceptance Criteria: Make into .Wav File
 * Acceptance Criteria: Make sure the sound quality is clean/clear
-* Status: Pending
+* Status: \<Luke\>
 
 ---
 
@@ -336,7 +337,7 @@ As Ann I want nice music at the end of the game session so I know the game is fi
 * Estimated Time: 2 hours
 * Acceptance Criteria: End game music
 * Acceptance Criteria: Make sure the sound quality is clean/clear
-* Status: Pending
+* Status: \<Andrew\>
 
 ---
 
@@ -347,3 +348,29 @@ As Steve I want the sounds of the game to fit perfectly in the game so I feel li
 * Acceptance Criteria: Sound levels are correct
 * Acceptance Criteria: Make sure the sound quality is clean/clear
 * Status: Pending
+
+---
+
+*Estimated Time: 4 hours
+*Acceptance Criteria: Countdown Timer and reset when player reaches position according to GDD (don't show first 2 seconds)
+*Acceptance Criteria: Goal which increments score when player hits it
+*Acceptance Criteria: Game ends when timer reaches 0
+*Status: \<Luke\>
+
+---
+
+As Ann I want nice music at the end of the game session so I know the game is finished
+
+* Estimated Time: 2 hours
+* Acceptance Criteria: Distance game mode background music
+* Acceptance Criteria: Make sure the sound quality is clean/clear
+* Status: \<Reece\>
+
+---
+
+*Estimated Time: 2 hours
+ * Acceptance Criteria: 3D model of a Flag
+ * Acceptance Criteria: PolyCount = 50
+ * Status: \<Reece\>
+
+---
