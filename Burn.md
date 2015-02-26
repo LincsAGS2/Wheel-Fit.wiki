@@ -9,7 +9,9 @@ All updates to the wiki relating to the current week's work should be complete b
 
 * Week 0 - 84 (10 hours per person - lecture(2) & meeting(2) = 6 hours of work per person. 
 
-6 * group members(5) = 30 * num weeks(3) = 90. 90 - scum master time (2*num of weeks(3) = 6) 90 - 6 = 84 )
+6 * group members(5) = 30 * num weeks(3) = 90. 
+
+90 - scum master time (2*num of weeks(3) = 6) 90 - 6 = 84 )
  
 i.e. beginning of the sprint, no work done yet, 84 hours of work remaining
 
