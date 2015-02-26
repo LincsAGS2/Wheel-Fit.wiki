@@ -266,7 +266,7 @@ As Steve I want Animated avalanches that block me so I have interesting obstacle
  * Estimated Time: 4 hours
  * Acceptance Criteria: animated 'avalanche' effect
  * Acceptance Criteria: slow the player if collision
- * Status: \<Adam\>
+ * Status: \<Accepted\>
 
 ---
 
@@ -300,7 +300,7 @@ As Emma I want to know that I have moved in the game with more than just a visua
 * Acceptance Criteria: 4 different swooshing sounds
 * Acceptance Criteria: Make into .Wav File
 * Acceptance Criteria: Make sure the sound quality is clean/clear
-* Status: \<Reece\>
+* Status: \<Accepted\>
 
 ---
 
@@ -309,7 +309,7 @@ As Ann I want some nice music to help me relax when I start to play this game
 * Estimated Time: 2 hours
 * Acceptance Criteria: Background music for main menu mode
 * Acceptance Criteria: Make sure the sound quality is clean/clear
-* Status: \<Andrew\>
+* Status: \<Accepted\>
 
 ---
 
@@ -320,7 +320,7 @@ As Emma I want a a kind of warning for when an avalanche coming towards me so I 
 * Acceptance Criteria: Make into .Wav File
 * Acceptance Criteria: Make sure the sound quality is clean/clear
 * Acceptance Criteria: Klaxon and Rumbling sounds 
-* Status: \<Adam\>
+* Status: \<Accepted\>
 
 ---
 As Steve I want some background sounds playing (like birds singing) so I feel like I'm outside
@@ -339,7 +339,7 @@ As Ann I want nice music at the end of the game session so I know the game is fi
 * Estimated Time: 2 hours
 * Acceptance Criteria: End game music
 * Acceptance Criteria: Make sure the sound quality is clean/clear
-* Status: \<Andrew\>
+* Status: \<Accepted\>
 
 ---
 
@@ -367,13 +367,13 @@ As Ann I want nice music at the end of the game session so I know the game is fi
 * Estimated Time: 2 hours
 * Acceptance Criteria: Distance game mode background music
 * Acceptance Criteria: Make sure the sound quality is clean/clear
-* Status: \<Reece\>
+* Status: \<Accepted\>
 
 ---
 As Steve I want a flag as my target so it feels like multilayer capture the flag games I play .
 *Estimated Time: 2 hours
  * Acceptance Criteria: 3D model of a Flag
  * Acceptance Criteria: PolyCount = 50
- * Status: \<Reece\>
+ * Status: \<Accepted\>
 
 ---
