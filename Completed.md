@@ -17,6 +17,8 @@ As Steve I would like an easy to use control system that allows me to pick up th
 
 ---
 
+---
+
 As Emma I want slalom obstacles that look like the ones from a real ski slope so that the environment is as immersive as possible
 
  * Estimated Time: 2 hours
@@ -244,7 +246,7 @@ As Ann I want nice music at the end of the game session so I know the game is fi
 
 ---
 
-As Ann I want nice music at the end of the game session so I know the game is finished
+As Ann I want different music playing in different game modes
 
 * Estimated Time: 2 hours
 * Acceptance Criteria: Distance game mode background music
@@ -256,6 +258,26 @@ As Steve I want a flag as my target so it feels like multilayer capture the flag
 *Estimated Time: 2 hours
  * Acceptance Criteria: 3D model of a Flag
  * Acceptance Criteria: PolyCount = 50
+ * Status: \<Accepted\>
+
+---
+
+As Emma I want Wheelchair controller input so I can play.
+
+ * Estimated Time: 4 hours
+ * Acceptance Criteria: correctly recognizes movement from wheelchair
+ * Acceptance Criteria: translates movement in the expected manner in each respective game mode
+ * Regression test: Test to see if Kinect knows if a player has rotated left or right
+ * Status: \<Accepted\>
+
+---
+
+As Steve a Score saving system would be great so I can challenge myself and others.
+
+ * Estimated Time: 2 hours
+ * Acceptance Criteria: score correctly saves after a race is finished
+ * Acceptance Criteria: score correctly displays on leader/score board
+ * Regression Test: re-orders leader/score board when a new score is added and that is higher than another score 
  * Status: \<Accepted\>
 
 ---
