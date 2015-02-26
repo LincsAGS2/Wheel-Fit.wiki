@@ -10,3 +10,5 @@ Status should show either:
 *Work that have been approved should have its story moved to the Completed page.
 
 ---
+
+Good luck you Gits!
