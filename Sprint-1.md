@@ -212,7 +212,7 @@ As Emma I want Wheelchair controller input so I can play.
  * Acceptance Criteria: correctly recognizes movement from wheelchair
  * Acceptance Criteria: translates movement in the expected manner in each respective game mode
  * Regression test: Test to see if Kinect knows if a player has rotated left or right
- * Status: \<Ashley\>
+ * Status: \<Accepted\>
 
 ---
 
@@ -239,7 +239,7 @@ As Steve a Score saving system would be great so I can challenge myself and othe
  * Acceptance Criteria: score correctly saves after a race is finished
  * Acceptance Criteria: score correctly displays on leader/score board
  * Regression Test: re-orders leader/score board when a new score is added and that is higher than another score 
- * Status: \<Ashley\>
+ * Status: \<Accepted\>
 
 ---
 
@@ -352,17 +352,18 @@ As Steve I want the sounds of the game to fit perfectly in the game so I feel li
 * Status: Pending
 
 ---
+As Emma I want a game mode that keeps me moving and one the go so I stay fit.
 
-*Estimated Time: 4 hours
-*Acceptance Criteria: Countdown Timer and reset when player reaches position according to GDD (don't show first 2 seconds)
-*Acceptance Criteria: Goal which increments score when player hits it
-*Acceptance Criteria: Game ends when timer reaches 0
-*Regression test: Timer always resets when player hits goal while score is updated in the correct manner
-*Status: \<Luke\>
+* Estimated Time: 4 hours
+* Acceptance Criteria: Countdown Timer and reset when player reaches position according to GDD (don't show first 2 seconds)
+* Acceptance Criteria: Goal which increments score when player hits it
+* Acceptance Criteria: Game ends when timer reaches 0
+* Regression test: Timer always resets when player hits goal while score is updated in the correct manner
+* Status: \<Luke\>
 
 ---
 
-As Ann I want nice music at the end of the game session so I know the game is finished
+As Ann I want different music playing in different game modes
 
 * Estimated Time: 2 hours
 * Acceptance Criteria: Distance game mode background music
