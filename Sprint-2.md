@@ -20,6 +20,6 @@ Acceptance Criteria: Countdown Timer and reset when player reaches position acco
 Acceptance Criteria: Goal which increments score when player hits it  
 Acceptance Criteria: Game ends when timer reaches 0  
 Regression test: Timer always resets when player hits goal while score is updated in the correct manner  
-Status: </Luke/>  
+Status: /<Luke/>  
 
 ---
