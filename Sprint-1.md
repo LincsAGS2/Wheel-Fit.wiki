@@ -329,7 +329,7 @@ As Steve I want some background sounds playing (like birds singing) so I feel li
 * Acceptance Criteria: ambiance/background sounds for skiing game mode
 * Acceptance Criteria: Make into .Wav File
 * Acceptance Criteria: Make sure the sound quality is clean/clear
-* Status: \<Luke\>
+* Status: \<Accepted\>
 
 ---
 
