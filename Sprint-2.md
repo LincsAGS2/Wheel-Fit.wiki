@@ -11,15 +11,15 @@ Status should show either:
 
 ---
 
-Good luck you Gits!
+Good luck you Gits!  
 
-As Emma I want a game mode that keeps me moving and one the go so I stay fit.
+As Emma I want a game mode that keeps me moving and one the go so I stay fit.  
 
-Estimated Time: 4 hours
-Acceptance Criteria: Countdown Timer and reset when player reaches position according to GDD (don't show first 2 seconds)
-Acceptance Criteria: Goal which increments score when player hits it
-Acceptance Criteria: Game ends when timer reaches 0
-Regression test: Timer always resets when player hits goal while score is updated in the correct manner
-Status: </Luke/>
+Estimated Time: 4 hours  
+Acceptance Criteria: Countdown Timer and reset when player reaches position according to GDD (don't show first 2 seconds)  
+Acceptance Criteria: Goal which increments score when player hits it  
+Acceptance Criteria: Game ends when timer reaches 0  
+Regression test: Timer always resets when player hits goal while score is updated in the correct manner  
+Status: <Luke>  
 
 ---
