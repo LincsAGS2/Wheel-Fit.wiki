@@ -38,7 +38,8 @@ Level/area for item collection and level start.
 
 acceptance criteria: snowy terrain  
 acceptance criteria: cabin for items and level load on exit  
-estimated time: 2 hours status: Adam  
+estimated time: 2 hours   
+status: Adam   
 
 ---  
 models:
