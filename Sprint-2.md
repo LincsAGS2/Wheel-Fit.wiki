@@ -68,9 +68,9 @@ As Anne I want items included that would be authentic to be representative of th
 
 As Steve I want dynamic as well as static obstacles to help keep the game challenging  
 
-*acceptance criteria: moves towards player acceptance criteria: slows player    
-*acceptance criteria: navigates around other objects, doesn't collide.      
-*estimated time: 4 hours  
+* acceptance criteria: moves towards player acceptance criteria: slows player    
+* acceptance criteria: navigates around other objects, doesn't collide.      
+* estimated time: 4 hours  
 * status: \<Tom\>   
 
 ---   
