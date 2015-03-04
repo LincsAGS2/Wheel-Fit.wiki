@@ -44,11 +44,12 @@ status: Adam
 ---  
 models:  
 
-items: skis, helmet/goggles,  
-acceptance criteria: 500 polys each  
-acceptance criteria: generally realistic  
-estimated time: 4 hours  
-Status: \<Nathan\>  
+*items: skis, helmet/goggles,  
+*acceptance criteria: 500 polys each  
+*acceptance criteria: generally realistic  
+*estimated time: 4 hours  
+*Status: \<Nathan\>  
+
 ---  
 
 items: poles, boots  
