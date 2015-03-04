@@ -19,9 +19,10 @@ Good luck you Gits!
 
 As Emma I want a game mode that keeps me moving and on the go so I stay fit and get used to my wheelchair.  
 
-Estimated Time: 8 hours  
-Acceptance Criteria: allows movement for left, right forwards and back  
-Status: Luke  
+* Estimated Time: 8 hours  
+* Acceptance Criteria: allows movement for left, right forwards and back  
+* Acceptance Criteria: is suitable for wheelchair control  
+Status: \<Luke\>    
 
 ---  
 collect items and start next level  
