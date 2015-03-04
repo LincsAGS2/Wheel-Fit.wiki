@@ -806,6 +806,8 @@ Status: Pending
 
 ---  
 
-As Steve I want non playable areas to be kept to a minimum so there should be no menus.
-* estimated time: 1 hour
-* Status \<tom\>
+As Steve I want non playable areas to be kept to a minimum so there should be no menus.  
+* estimated time: 1 hour  
+* acceptance criteria: menus removed
+* acceptance criteria: game starts after 5 second delay on splash screen   
+* Status \<tom\>  
