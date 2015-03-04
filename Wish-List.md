@@ -805,3 +805,7 @@ Acceptance criteria:
 Status: Pending  
 
 ---  
+
+As Steve I want non playable areas to be kept to a minimum so there should be no menus.
+* estimated time: 1 hour
+* Status \<tom\>
