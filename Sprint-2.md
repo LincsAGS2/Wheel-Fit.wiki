@@ -72,6 +72,7 @@ As Steve I want dynamic as well as static obstacles to help keep the game challe
 *acceptance criteria: navigates around other objects, doesn't collide.      
 *estimated time: 4 hours  
 * status: \<Tom\>   
+
 ---   
 
 As Steve I want snow particle effects that give the game a sense of realism    
@@ -80,6 +81,7 @@ As Steve I want snow particle effects that give the game a sense of realism
 * acceptance criteria: realistic   
 * estimated time: 1 hour   
 * status: \<Tom\>   
+
 ---   
 
 As Steve immersive snow effect splash on screen when collisions occur would help improve immersion.  
@@ -88,6 +90,7 @@ As Steve immersive snow effect splash on screen when collisions occur would help
 * acceptance criteria: 0.5-1 second on screen and fade out.  
 * estimated time: 1 hour  
 * status: \<Tom\>   
+
 ---  
 
 As a gamer It is important for a 3D raft model to be included to create an immersive experience that fits the style of the game.   
@@ -96,6 +99,7 @@ As a gamer It is important for a 3D raft model to be included to create an immer
 * Acceptance Criteria: 3D model raft that is a suitable size for the wheelchair   
 * Acceptance Criteria: 1000 polys   
 * Status: \<Reece\>  
+
 ---  
 
 As Steve, a hardcore gamer It is important for Water reaction animation for raft in rafting game mode to be included to create an immersive experience.   
@@ -104,6 +108,7 @@ As Steve, a hardcore gamer It is important for Water reaction animation for raft
 * Acceptance Criteria: relatively realistic water effects   
 * Acceptance Criteria: relatively realistic water movement   
 Status: \<Tom\>  
+
 ---  
 
 As Steve I want a dynamic mudslide to occur to add realism and variation to obstacles  
@@ -112,4 +117,5 @@ As Steve I want a dynamic mudslide to occur to add realism and variation to obst
 * acceptance criteria: uses particle generation 
 * estimated time: 4 hours  
 * status: \<Nathan\>  
+
 --- 
