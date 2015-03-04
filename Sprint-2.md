@@ -22,7 +22,7 @@ As Emma I want a game mode that keeps me moving and on the go so I stay fit and 
 * Estimated Time: 8 hours  
 * Acceptance Criteria: allows movement for left, right forwards and back  
 * Acceptance Criteria: is suitable for wheelchair control  
-Status: \<Luke\>    
+* Status: \<Luke\>    
 
 ---  
 As Emma I would want to be able to collect items and start next level through movement of the chair. 
@@ -51,7 +51,7 @@ As Anne, a keen traveler I want items included that would be used on skiing holi
 * acceptance criteria: generally realistic  
 * acceptance criteria: textured  
 * estimated time: 4 hours  
-* Status: \<Nathan\>  
+* status: \<Nathan\>   
 
 ---  
 
