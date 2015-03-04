@@ -63,6 +63,7 @@ As Anne I want items included that would be authentic to be representative of th
 * acceptance criteria: textured  
 * estimated time: 4 hours  
 * Status: \<Reece\>    
+
 ---   
 
 As Steve I want dynamic as well as static obstacles to help keep the game challenging  
