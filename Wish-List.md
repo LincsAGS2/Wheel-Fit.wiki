@@ -794,3 +794,14 @@ mudslide (particle generator)
 acceptance criteria: relatively realistic  
 estimated time: 4 hours  
 status: Nathan   
+
+---  
+
+As Steve I want the background of the game to give the impression that I am skiing down a mountain slope so that I can become more easily immersed in the game experience  
+Estimated time: Unknown  
+Acceptance criteria:  
+Acceptance criteria:  
+Acceptance criteria:  
+Status: Pending  
+
+---  
