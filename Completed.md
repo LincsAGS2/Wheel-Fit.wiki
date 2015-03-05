@@ -8,6 +8,16 @@ Sprint 2 week 1
 
 ---
 
+As Steve It is important for Water reaction animation for raft in rafting game mode to be included to create an immersive experience.  
+
+* Estimated Time: 2 hours  
+* Acceptance Criteria: relatively realistic water effects  
+* Acceptance Criteria: relatively realistic water movement  
+* Status: \<Tom\>  
+
+---
+
+
 As Emma I want a game mode that keeps me moving and on the go so I stay fit and get used to my wheelchair.  
 
 * Estimated Time: 8 hours  
