@@ -22,7 +22,7 @@ As Emma I would want to be able to collect items and start next level through mo
 * Acceptance criteria: collect items on collision  
 * Acceptance criteria: message that says it's collected   
 * Acceptance criteria: level loads on correct collision  
-* Status: \<Adam\>  
+* Status: \<Accepted\>  
 
 ---  
 
