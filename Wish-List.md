@@ -798,16 +798,27 @@ status: Nathan
 ---  
 
 As Steve I want the background of the game to give the impression that I am skiing down a mountain slope so that I can become more easily immersed in the game experience  
-Estimated time: Unknown  
-Acceptance criteria:  
-Acceptance criteria:  
-Acceptance criteria:  
-Status: Pending  
+* Estimated time: Unknown    
+* Acceptance criteria:  
+* Acceptance criteria:  
+* Acceptance criteria:  
+* Status: Pending  
 
 ---  
 
-As Steve I want non playable areas to be kept to a minimum so there should be no menus.  
+As Steve I want non playable areas to be kept to a minimum so there should be no menus.    
 * estimated time: 1 hour  
-* acceptance criteria: menus removed
-* acceptance criteria: game starts after 5 second delay on splash screen   
+* acceptance criteria: menus removed  
+* acceptance criteria: game starts after 5 second delay on splash screen     
 * Status \<tom\>  
+
+---
+
+As the client I want the camera to be first person instead of third so there's no specific avatar  
+* acceptance criteria: first person
+* acceptance criteria: able to view pair of skis slightly below player
+* status \<unknown\> 
+
+---
+
+
