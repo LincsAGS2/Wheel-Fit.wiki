@@ -119,3 +119,10 @@ As Steve I want a dynamic mudslide to occur to add realism and variation to obst
 * status: \<Nathan\>  
 
 --- 
+
+As a gamer It is important for Water reaction animation for raft in rafting game mode to be included to create an immersive experience.  
+
+* Estimated Time: 2 hours  
+* Acceptance Criteria: relatively realistic water effects  
+* Acceptance Criteria: relatively realistic water movement  
+* Status: \<Tom\>  
