@@ -13,7 +13,7 @@ As Steve It is important for Water reaction animation for raft in rafting game m
 * Estimated Time: 2 hours  
 * Acceptance Criteria: relatively realistic water effects  
 * Acceptance Criteria: relatively realistic water movement  
-* Status: \<Tom\>  
+* Status: \<accepted\>  
 
 ---
 
