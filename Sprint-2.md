@@ -93,7 +93,7 @@ As Steve immersive snow effect splash on screen when collisions occur would help
 
 ---  
 
-As a gamer It is important for a 3D raft model to be included to create an immersive experience that fits the style of the game.   
+As Steve, a gamer It is important for a 3D raft model to be included to create an immersive experience that fits the style of the game.   
 
 * Estimated Time: 4 hours   
 * Acceptance Criteria: 3D model raft that is a suitable size for the wheelchair   
