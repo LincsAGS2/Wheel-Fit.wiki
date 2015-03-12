@@ -8,6 +8,27 @@ Only the Scrum Master should edit this page.
 
 ---
 
+
+rafting object - wet suit
+* acceptance criteria: poly count = 500  
+* estimated time:  2 hours
+* Status:\<Accepted\>  
+
+---
+
+rafting object - life jacket
+* acceptance criteria: poly count = 250
+* estimated time:  2 hours
+* Status:\<Accepted\>  
+
+---
+
+rafting object - paddles
+* acceptance criteria: poly count = 250
+* estimated time:  2 hours
+* Status:\<Accepted\>  
+
+---
 As Steve, I want there to be a water rafting game mode so that I do not get bored of playing just the skiing mode and I will be able to pretend that I am inside of a raft going down a river
 
 Estimated Time = 8 hrs
