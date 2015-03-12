@@ -12,3 +12,5 @@ Action = new level generation where by it generated a level at the beginning of 
 
 Regression test for first person view:
 * each time an object is edited or added to the scene run in play mode to ensure it is correctly visible and behaving as expected in first person mode
+
+Result: outcome as expected, no action needed
