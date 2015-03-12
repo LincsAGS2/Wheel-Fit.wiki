@@ -53,11 +53,11 @@ Object generation
 
 As Emma I would like an area to move around in before the main game starts, so I can get used to using a wheelchair to control a game.
 
-acceptance criteria: 4 doors/exit areas, skiing, skiing endless.. rafting, rafting endless
-acceptance criteria: interior
-acceptance criteria: big enough for player to move around in realistically.
-estimated time: 8 hours
-Status:\<Reece\> 
+* acceptance criteria: 4 doors/exit areas, skiing, skiing endless.. rafting, rafting endless
+* acceptance criteria: interior
+* acceptance criteria: big enough for player to move around in realistically.
+* estimated time: 8 hours
+* Status:\<Reece\> 
 --- 
 
 rafting object - wet suit
