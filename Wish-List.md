@@ -902,8 +902,11 @@ Item Pickup sound effects
 S2W3 possible tasks
 
 * Compile prefabs of completed work
-* obstacle deletion
-* obstacle movement
+* obstacle deletion - done
+* obstacle movement - done
+* rain effects on skiing mode
+* NPC - player collision
+*
 
 
 
