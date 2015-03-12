@@ -899,6 +899,14 @@ Item Pickup sound effects
 * acceptance criteria: positive, light 'ding' sound.
 * Status:\<Nathan\>  
 
+S2W3 possible tasks
+
+* Compile prefabs of completed work
+* obstacle deletion
+* obstacle movement
+
+
+
 
 
 
