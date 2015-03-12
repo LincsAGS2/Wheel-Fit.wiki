@@ -4,7 +4,7 @@ User Stories from any sprint go below once approved by the group
 
 Only the Scrum Master should edit this page.
 
-Sprint 2 week 1  
+**Sprint 2 week 1**  
 
 ---
 
@@ -398,3 +398,53 @@ As Steve a Score saving system would be great so I can challenge myself and othe
  * Status: \<Accepted\>
 
 ---
+
+**sprint 2 week 2**
+
+As the client I want the camera to be first person instead of third so there's no specific avatar  
+* estimated time: 1 hour
+* acceptance criteria: first person  
+* acceptance criteria: able to view pair of skis slightly below player  
+* status \<Accepted\> 
+
+---
+
+As Steve I want non playable areas to be kept to a minimum so there should be no menus.    
+* estimated time: 1 hour  
+* acceptance criteria: menus removed  
+* acceptance criteria: game starts after 5 second delay on splash screen     
+* Status \<Accepted\>  
+
+---
+
+As Emma I would like an area to move around in before the main game starts, so I can get used to using a wheelchair to control a game.
+
+* acceptance criteria: 4 doors/exit areas, skiing, skiing endless.. rafting, rafting endless
+* acceptance criteria: interior
+* acceptance criteria: big enough for player to move around in realistically.
+* estimated time: 8 hours
+* Status:\<Accepted\>
+
+---
+
+sky boxes
+
+sky box for item collection(shop area), skiing mode, rafting mode
+* acceptance criteria: non standard sky box
+* estimated time: 4 hours
+* Status:\<Accepted\> 
+
+---
+
+As i am recently wheelchair bound, i would like to see a game with a casual mode so i do not feel like i am being tested
+ 
+* Acceptance Criteria: no timing or limit. 
+* Acceptance Criteria: endless mode for both skiing and rafting scenes.
+* Acceptance Criteria: saved as separate scenes
+* Estimated Time: 4 hours
+* Status:\<Accepted\> 
+
+---
+
+
+ 
