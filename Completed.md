@@ -8,6 +8,56 @@ Only the Scrum Master should edit this page.
 
 ---
 
+As Steve, I want there to be a water rafting game mode so that I do not get bored of playing just the skiing mode and I will be able to pretend that I am inside of a raft going down a river
+
+Estimated Time = 8 hrs
+* Acceptance Criteria 1 = All Tasks complete with each sub criteria met
+* Acceptance Criteria 2 = Each task created within its own Branch
+* Acceptance Criteria 3 = Each task has corresponding prefabs created
+* Acceptance Criteria 4 = No merge conflicts
+* Acceptance Criteria 5 = Each task can be easily ported to other game modes
+* Status:\<Accepted\>  
+
+Task 1 = Level Generation
+* Estimated Time = 2hrs
+* Acceptance Criteria 1 for Task 1 = Able to create a mesh of any size
+* Acceptance Criteria 2 for Task 1 = Uses the same water effects as previously created
+* Acceptance Criteria 3 for Task 1 = Able to change mesh square size to increase performance
+* Status:\<Accepted\>  
+
+Task 2 = Obstacle Generation
+* Estimated Time = 2hrs
+* Acceptance Criteria 1 for Task 2 = Obstacles randomly generate
+* Acceptance Criteria 2 for Task 2 = Obstacles never over lap
+* Acceptance Criteria 3 for Task 2 = Can choose how many obstacles are created
+* Acceptance Criteria 4 for Task 2 = Can pick desired area that the Obstacles spawn
+* Acceptance Criteria 5 for Task 2 = Can be called multiple times for endless game mode
+* Status:\<Accepted\>  
+
+Task 3 = Obstacle and NPC Movement
+* Estimated Time = 1hrs
+* Acceptance Criteria 1 for Task 3 = Obstacles and NPC’s move towards the players position continually
+* Acceptance Criteria 2 for Task 3 = Can change the speed movement
+* Status:\<Accepted\>  
+
+Task 4 = Obstacle and NPC Deletion
+* Estimated Time = 1hrs
+* Acceptance Criteria 1 for Task 4 = Detects when obstacles and NPC’s go behind the players position
+* Acceptance Criteria 2 for Task 4 = Deletes the correct obstacles or NPC
+* Status:\<Accepted\>  
+
+Task 5 = NPC Pathfinding
+Estimated Time = 2hrs
+* Acceptance Criteria 1 for Task 5 = Prefab created and can be used multiple times without issue
+* Acceptance Criteria 2 for Task 5 = NPC prefab contains NavMeshAgent
+* Acceptance Criteria 3 for Task 5 = NPC’s use unity’s NavMesh to path find
+* Acceptance Criteria 4 for Task 5 = NPC’s path find correctly to their target destination
+* Acceptance Criteria 5 for Task 5 = NPC’s attempt to allays be in front on the same axis as the player
+* Acceptance Criteria 6 for Task 5 = New obstacle prefabs created with the component “NavMeshObstacle”
+* Status:\<Accepted\>  
+
+---
+
 As Steve It is important for Water reaction animation for raft in rafting game mode to be included to create an immersive experience.  
 
 * Estimated Time: 2 hours  
