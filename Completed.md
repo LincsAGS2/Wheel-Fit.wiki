@@ -8,6 +8,12 @@ Only the Scrum Master should edit this page.
 
 ---
 
+Item Pickup sound effects  
+* Estimated Time: 2 hours
+* acceptance criteria: positive, light 'ding' sound.
+* Status:\<Accepted\> 
+
+---
 
 rafting object - wet suit
 * acceptance criteria: poly count = 500  
