@@ -57,7 +57,7 @@ As Emma I would like an area to move around in before the main game starts, so I
 * acceptance criteria: interior
 * acceptance criteria: big enough for player to move around in realistically.
 * estimated time: 8 hours
-* Status:\<Reece\> 
+* Status:\<Reece\>
 --- 
 
 rafting object - wet suit
