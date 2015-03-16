@@ -893,23 +893,124 @@ As an individual with competitive friends a Score saving system is required in o
 
 ---  
 
-
 Item Pickup sound effects  
 * Estimated Time: 2 hours
 * acceptance criteria: positive, light 'ding' sound.
 * Status:\<Nathan\>  
 
-S2W3 possible tasks
+S2W3 tasks
 
-* Compile prefabs of completed work
-* obstacle deletion - done
-* obstacle movement - done
-* rain effects on skiing mode
-* NPC - player collision
-*
+***
+
+### As Steve i want there to be a water rafting game mode so that i can pretend that i am white water rafting  
+Estimated Time: 2 hours    
+Acceptance Criteria 1: Rafting Scene put together  
+Acceptance Criteria 2:  
+Status: Thomas  
+
+***
+
+### As Steve i want there to be a raining effect on the rafting game mode so that the it looks like i am in the in the center of a rain forest  
+Estimated Time: 1 hours  
+Acceptance Criteria 1:  
+Acceptance Criteria 2:  
+Status: Thomas  
+
+***
+
+### As Steve i want the rafting mode to have a GUI providing vital information so that i can easily see my current speed and score  
+Estimated Time: 1 hours  
+Acceptance Criteria 1: Players Speed is displayed
+Acceptance Criteria 2: Players Score is displayed
+Acceptance Criteria 3: Amount of Obstacles hit  
+Acceptance Criteria 4: GUI Text is Large and BOLD,so that it is easy to see  
+Acceptance Criteria 5: Working GUI prefab created which can be used in both modes  
+Status: Thomas  
+
+***
+
+### As Steve i want non-playable characters to spawn which act as obstacles for the player so that i have a challenging opponent to dodge  
+Estimated Time: 2 hours  
+Acceptance Criteria 1: NPC's spawn and move forwards
+Acceptance Criteria 2: NPC's do not collide with obstacles
+Acceptance Criteria 3: 
+Status: Thomas  
+
+***
+
+### "Port rafting mode prefabs over to skiing mode"  
+Estimated Time: 2 hours  
+Acceptance Criteria 1: Mesh generation working in skiing mode  
+Acceptance Criteria 2: Obstacle generation working in skiing mode  
+Acceptance Criteria 3: Working GUI prefab added to skiing mode  
+Status: Thomas  
 
 
+##OTHERS  
 
+### Movement needs completing  
+Estimated Time: ? hours  
+Acceptance Criteria 1:  
+Acceptance Criteria 2:  
+Status:  
+
+***
+
+### Endless mode  
+Estimated Time: ? hours   
+Acceptance Criteria 1:  
+Acceptance Criteria 2:  
+Status:  
+
+***
+
+### Link Scenes to start Level 
+Estimated Time: ? hours  
+Acceptance Criteria 1: 
+Acceptance Criteria 2: 
+Status: 
+
+***
+
+### Skiing mode Splash screen  
+Estimated Time: ? hours  
+Acceptance Criteria 1: 1920x1080
+Acceptance Criteria 2: Snow effect on screen
+Status: 
+
+***
+
+### Water mode Splash Screen 
+Estimated Time: ? hours  
+Acceptance Criteria 1: 1920x1080
+Acceptance Criteria 2: Water effect on screen 
+Status: 
+
+***
+
+### Leader boards   
+Estimated Time: ? hours  
+Acceptance Criteria 1: 
+Acceptance Criteria 2: 
+Status: 
+
+***
+
+### Animate skier NPC
+Estimated Time: ? hours  
+Acceptance Criteria 1: 
+Acceptance Criteria 2: 
+Status: 
+
+***
+
+### Raining Sound effect
+Estimated Time: ? hours  
+Acceptance Criteria 1: 
+Acceptance Criteria 2: 
+Status: 
+
+***
 
 
 
