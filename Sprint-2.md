@@ -30,17 +30,20 @@ As an individual with competitive friends a Score saving system is required in o
 As Emma, I would like a splash effect image for when I collide with objects in the ski game mode
 
 Estimated Time: 2 hours    
-Acceptance Criteria 1: Has to be 1920x1080 in size 
-Acceptance Criteria 2: Needs to appear like snow has hit the screen  
-Status: Nathan    
+* Acceptance Criteria 1: Has to be 1920x1080 in size 
+* Acceptance Criteria 2: Needs to appear like snow has hit the screen  
+
+Status:\<Nathan\>   
 
 ---
 
 As Emma, I would like a splash effect image for when I collide with objects in the rafting game mode
 Estimated Time: 2 hours    
-Acceptance Criteria 1: Has to be 1920x1080 in size   
-Acceptance Criteria 2: Needs to appear like water has splashed the screen 
-Status: Nathan    
+
+* Acceptance Criteria 1: Has to be 1920x1080 in size   
+* Acceptance Criteria 2: Needs to appear like water has splashed the screen 
+
+Status:\<Nathan\>    
 
 ---
 
@@ -52,7 +55,7 @@ Estimated time 4 hours
 * Acceptance criteria 3: trees are fully textured with appropriate and realistic texture
 * Acceptance criteria 4: player skis are fully textured with appropriate and realistic texture
 
-Status: <Nathan> 
+Status:\<Nathan\>
 
 ---
 
