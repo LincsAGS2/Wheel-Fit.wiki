@@ -699,189 +699,6 @@ o	As a PE teacher I would like a dodgeball game mode so people who use wheelchai
 
 sprint 2 wishlist stories. (tasks need turning into user or dev stories)  
 
-
-
-As Emma I want a game mode that keeps me moving and on the go so I stay fit and get used to my wheelchair.  
-
-Estimated Time: 8 hours  
-Acceptance Criteria: allows movement for left, right forwards and back  
-Status: Luke  
-
----
-
-collect items and start next level  
-
-estimated time: 4 hours  
-Acceptance criteria: collect items on collision
-Acceptance criteria: message that says it's collected  
-Acceptance criteria: level loads on correct collision  
-Status: Adam  
-
----
-
-Level/area for item collection and level start.
-
-acceptance criteria: snowy terrain
-acceptance criteria: cabin for items and level load on exit
-estimated time: 2 hours
-status: Adam  
-
----
-
-
-models:
-
-items: skis, helmet/goggles,  
-acceptance criteria: 500 polys each   
-acceptance criteria: generally realistic   
-estimated time: 4 hours  
-Status: Nathan
-
----
-
-items: poles, boots  
-acceptance criteria: 500 polys each   
-acceptance criteria: generally realistic     
-estimated time: 4 hours  
-Status: Reece  
-
---- 
-
-skier dynamic obstacle  
-acceptance criteria: moves towards player 
-acceptance criteria: slows player   
-acceptance criteria: navigates around other objects, doesn't collide.  
-estimated time: 4 hours   
-status: Tom    
-
----
-
-snow particle effects
-acceptance criteria: particles that generate over player    
-acceptance criteria: realistic  
-estimated time: 1 hour  
-status: Tom  
-
----
-
-snow effect splash on screen upon collision
-acceptance criteria: upon collision show snow splash
-acceptance criteria: 0.5-1 second on screen and fade out.
-estimated time: 1 hour 
-status: Tom  
-
----
-
-As a gamer It is important for a 3D raft model to be included to create an immersive experience that fits the style of the game.
-
-Estimated Time: 4 hours  
-Acceptance Criteria: 3D model raft that is a suitable size for the wheelchair  
-Acceptance Criteria: 1000 polys  
-Status: Reece  
-
----
-
-As a gamer It is important for Water reaction animation for raft in rafting game mode to be included to create an immersive experience.  
-
-Estimated Time: 2 hours  
-Acceptance Criteria: relatively realistic water effects  
-Acceptance Criteria: relatively realistic water movement  
-Status: Tom  
-
----
-
-mudslide (particle generator)  
-acceptance criteria: relatively realistic  
-estimated time: 4 hours  
-status: Nathan   
-
----------------------------------------------------------------------------------
-
-SPRINT 2 WEEK 2  
-
-As the client I want the camera to be first person instead of third so there's no specific avatar  
-* estimated time: 1 hour
-* acceptance criteria: first person  
-* acceptance criteria: able to view pair of skis slightly below player  
-* status \<Adam\> 
-
---- 
-
-As Steve I want non playable areas to be kept to a minimum so there should be no menus.    
-* estimated time: 1 hour  
-* acceptance criteria: menus removed  
-* acceptance criteria: game starts after 5 second delay on splash screen     
-* Status \<Adam\>  
-
----
-
-Level generation - level generation for raft game  
-* acceptance criteria: use the same water effects that previously created  
-* acceptance criteria: generate it into a suitable level  
-* acceptance criteria: suitable = wide enough for raft and object spawning with realistic chance of success  
-* acceptance criteria: works with path finding for other rafter  
-* estimated time: 4 hours
-* Status:\<Tom\>  
-
----
-
-Object generation  
-* acceptance criteria: spawn objects with realistic sizes  
-* acceptance criteria: realistic density  
-* estimated time: 4 hours  
-* Status:\<Tom\>  
-
----  
-
-Place to keep items  warehouse with rows(racks, shelves or something) for objects  
-* acceptance criteria: 4 doors/exit areas, skiing, skiing endless.. rafting, rafting endless
-* acceptance criteria: interior 
-* acceptance criteria: big enough for player to move around in realistically.   
-* acceptance criteria: multiple exit doors for each game/mode   
-* estimated time:  8 hours
-* Status:\<Reece\>  
-
---- 
-
-rafting object - wet suit
-* acceptance criteria: poly count = 500  
-* estimated time:  2 hours
-* Status:\<Nathan\>  
-
----
-
-rafting object - life jacket
-* acceptance criteria: poly count = 250
-* estimated time:  2 hours
-* Status:\<Nathan\>  
-
----
-
-rafting object - paddles
-* acceptance criteria: poly count = 250
-* estimated time:  2 hours
-* Status:\<Nathan\>  
-
----
-
-sky boxes
-
-sky box for item collection(shop area), skiing mode, rafting mode
-* acceptance criteria: non standard sky box
-* estimated time: 4 hours
-* Status:\<Luke\>  
-
----
-
-As i am recently wheelchair bound, i would like to see a game with a casual mode so i do not feel like i am being tested
-
- 
-* Acceptance Criteria: no timing or limit. 
-* Acceptance Criteria: endless mode for both skiing and rafting scenes.
-* Acceptance Criteria: saved as separate scenes
-* Estimated Time: 4 hours
-* Status:\<Adam\> 
-
 ---
 
 As an individual with competitive friends a Score saving system is required in order to challenge myself and others.
@@ -893,46 +710,33 @@ As an individual with competitive friends a Score saving system is required in o
 
 ---  
 
-Item Pickup sound effects  
-* Estimated Time: 2 hours
-* acceptance criteria: positive, light 'ding' sound.
-* Status:\<Nathan\>  
-
 S2W3 tasks
 
 ***
 
-### As Steve i want there to be a water rafting game mode so that i can pretend that i am white water rafting  
-Estimated Time: 2 hours    
+### As Steve i want there to be a water rafting game mode so that i can pretend that i am white water rafting   
+Estimated Time: 2 hours     
 Acceptance Criteria 1: Rafting Scene put together  
 Acceptance Criteria 2:  
 Status: Thomas  
 
 ***
 
-### As Steve i want there to be a raining effect on the rafting game mode so that the it looks like i am in the in the center of a rain forest  
-Estimated Time: 1 hours  
-Acceptance Criteria 1:  
-Acceptance Criteria 2:  
-Status: Thomas  
-
-***
-
-### As Steve i want the rafting mode to have a GUI providing vital information so that i can easily see my current speed and score  
-Estimated Time: 1 hours  
-Acceptance Criteria 1: Players Speed is displayed
-Acceptance Criteria 2: Players Score is displayed
-Acceptance Criteria 3: Amount of Obstacles hit  
+### As Steve i want the rafting mode to have a GUI providing vital information so that i can easily see my current speed and score   
+Estimated Time: 2 hours  
+Acceptance Criteria 1: Players Speed is displayed  
+Acceptance Criteria 2: Players Score is displayed  
+Acceptance Criteria 3: Amount of Obstacles hit   
 Acceptance Criteria 4: GUI Text is Large and BOLD,so that it is easy to see  
 Acceptance Criteria 5: Working GUI prefab created which can be used in both modes  
 Status: Thomas  
 
 ***
 
-### As Steve i want non-playable characters to spawn which act as obstacles for the player so that i have a challenging opponent to dodge  
-Estimated Time: 2 hours  
-Acceptance Criteria 1: NPC's spawn and move forwards
-Acceptance Criteria 2: NPC's do not collide with obstacles
+### As Steve i want non-playable characters to spawn which act as obstacles for the player so that i have a challenging opponent to dodge   
+Estimated Time: 2 hours   
+Acceptance Criteria 1: NPC's spawn and move forwards  
+Acceptance Criteria 2: NPC's do not collide with obstacles  
 Acceptance Criteria 3: 
 Status: Thomas  
 
@@ -946,72 +750,129 @@ Acceptance Criteria 3: Working GUI prefab added to skiing mode
 Status: Thomas  
 
 
-##OTHERS  
+***
 
-### Movement needs completing  
-Estimated Time: ? hours  
+### Endless mode Implemented  
+Estimated Time: 2 hours   
 Acceptance Criteria 1:  
 Acceptance Criteria 2:  
-Status:  
+Status: Adam      
 
 ***
 
-### Endless mode  
-Estimated Time: ? hours   
+### Link Scenes to start Level   
+Estimated Time: 2 hours    
+Acceptance Criteria 1:   
+Acceptance Criteria 2:   
+Status: Adam  
+
+***
+
+### NPC kayak [Linky to image](https://www.canoekayak.co.uk/Articles/The-Best-Canoes-Kayaks-and-Paddling-Gear-of-the-Year---The--2012-Canoe-and-Kayak-UK-Awards/_ft935_tp27_cat9)
+Estimated Time: 4 hours    
+Acceptance Criteria 1: Kayak Model  
+Acceptance Criteria 2: Person inside  
+Status: Adam   
+
+***
+
+### Skiing mode Splash Effect Image ( on collision )  
+Estimated Time: 2 hours    
+Acceptance Criteria 1: 1920x1080  
+Acceptance Criteria 2: Snow effect on screen  
+Status: Nathan    
+
+***
+
+### Water mode Splash Effect Image ( on collision )  
+Estimated Time: 2 hours    
+Acceptance Criteria 1: 1920x1080  
+Acceptance Criteria 2: Water effect on screen   
+Status: Nathan    
+
+***
+
+### Texturing needed    
+Estimated Time: 4 hours  
+Status: Nathan   
+
+Task 1   
+Estimated Time: 1 hours   
+Acceptance Criteria 1:    
+Acceptance Criteria 2:    
+Status: Nathan    
+ 
+Task 2 - Trees   
+Estimated Time: 1 hours   
+Acceptance Criteria 1: Texture current tree model  
+Acceptance Criteria 2:    
+Status: Nathan    
+
+Task 3 - Player Skies    
+Estimated Time: 1 hours   
+Acceptance Criteria 1: Texture current player skies   
+Acceptance Criteria 2:    
+Status: Nathan    
+ 
+Task 4 - Snow Drift     
+Estimated Time: 1 hours   
+Acceptance Criteria 1:    
+Acceptance Criteria 2:    
+Status: Nathan    
+
+***
+
+### Animate skier NPC  
+Estimated Time: 4 hours    
+Acceptance Criteria 1: Animate Skier  
+Acceptance Criteria 2:   
+Status: Reece  
+
+***
+
+Texturing Skiers  
+Estimated Time: 2 hours   
+Acceptance Criteria 1:   
+Acceptance Criteria 2:   
+Status: Reece  
+
+***
+
+### Movement needs completing and testing  
+Estimated Time: 5 hours   
+Acceptance Criteria 1:   
+Acceptance Criteria 2:   
+Status: luke  
+
+Task 1 - Complete Movement  
+Estimated Time: 1 hours   
+Acceptance Criteria 1:    
+Acceptance Criteria 2:   
+Status: luke  
+
+Task 2 - Testing movement  
+Estimated Time: 4 hours   
+Acceptance Criteria 1: Regression tests  
+Acceptance Criteria 2: test it always works   
+Status: luke  
+
+***
+
+### Raining Sound effect  
+Estimated Time: 1 hours  
 Acceptance Criteria 1:  
 Acceptance Criteria 2:  
-Status:  
+Status: Luke  
 
 ***
 
-### Link Scenes to start Level 
-Estimated Time: ? hours  
-Acceptance Criteria 1: 
-Acceptance Criteria 2: 
-Status: 
+### As Steve i want there to be a raining effect on the rafting game mode so that the it looks like i am in the in the center of a rain forest  
+Estimated Time: 2 hours  
+Acceptance Criteria 1:  
+Acceptance Criteria 2:  
+Status: Luke  
 
 ***
-
-### Skiing mode Splash screen  
-Estimated Time: ? hours  
-Acceptance Criteria 1: 1920x1080
-Acceptance Criteria 2: Snow effect on screen
-Status: 
-
-***
-
-### Water mode Splash Screen 
-Estimated Time: ? hours  
-Acceptance Criteria 1: 1920x1080
-Acceptance Criteria 2: Water effect on screen 
-Status: 
-
-***
-
-### Leader boards   
-Estimated Time: ? hours  
-Acceptance Criteria 1: 
-Acceptance Criteria 2: 
-Status: 
-
-***
-
-### Animate skier NPC
-Estimated Time: ? hours  
-Acceptance Criteria 1: 
-Acceptance Criteria 2: 
-Status: 
-
-***
-
-### Raining Sound effect
-Estimated Time: ? hours  
-Acceptance Criteria 1: 
-Acceptance Criteria 2: 
-Status: 
-
-***
-
 
 
 
