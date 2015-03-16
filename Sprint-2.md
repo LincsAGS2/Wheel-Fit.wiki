@@ -46,11 +46,13 @@ Status: Nathan
 
 As Steve ,I would like all objects to be textured in both the ski and rafting modes
 Estimated time 4 hours 
-*Acceptance criteria 1: raft is fully textured and with appropriate and realistic texture
-*Acceptance criteria 2: ski boot is fully textured and with appropriate and realistic texture
-*Acceptance criteria 3: trees are fully textured with appropriate and realistic texture
-*Acceptance criteria 4: player skis are fully textured with appropriate and realistic texture
-Status: Nathan 
+
+* Acceptance criteria 1: raft is fully textured and with appropriate and realistic texture
+* Acceptance criteria 2: ski boot is fully textured and with appropriate and realistic texture
+* Acceptance criteria 3: trees are fully textured with appropriate and realistic texture
+* Acceptance criteria 4: player skis are fully textured with appropriate and realistic texture
+
+Status: <Nathan> 
 
 ---
 
