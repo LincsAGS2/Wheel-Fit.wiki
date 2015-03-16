@@ -776,49 +776,6 @@ Status: Adam
 
 ***
 
-### Skiing mode Splash Effect Image ( on collision )  
-Estimated Time: 2 hours    
-Acceptance Criteria 1: 1920x1080  
-Acceptance Criteria 2: Snow effect on screen  
-Status: Nathan    
-
-***
-
-### Water mode Splash Effect Image ( on collision )  
-Estimated Time: 2 hours    
-Acceptance Criteria 1: 1920x1080  
-Acceptance Criteria 2: Water effect on screen   
-Status: Nathan    
-
-***
-
-### Texturing needed    
-Estimated Time: 4 hours  
-Status: Nathan   
-
-Task 1   
-Estimated Time: 1 hours   
-Acceptance Criteria 1:    
-Acceptance Criteria 2:    
-Status: Nathan    
- 
-Task 2 - Trees   
-Estimated Time: 1 hours   
-Acceptance Criteria 1: Texture current tree model  
-Acceptance Criteria 2:    
-Status: Nathan    
-
-Task 3 - Player Skies    
-Estimated Time: 1 hours   
-Acceptance Criteria 1: Texture current player skies   
-Acceptance Criteria 2:    
-Status: Nathan    
- 
-Task 4 - Snow Drift     
-Estimated Time: 1 hours   
-Acceptance Criteria 1:    
-Acceptance Criteria 2:    
-Status: Nathan    
 
 ***
 
