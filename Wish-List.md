@@ -781,8 +781,8 @@ Status: Adam
 
 ### As Steve I want the skiers to have at least simple animations to make the game seem more realistic     
 Estimated Time: 4 hours    
-Acceptance Criteria 1: Have an animation which moves the skiers arms, so it look like they are skiing
-Acceptance Criteria 2: Make the animation loop seamlessly
+Acceptance Criteria 1: Have an animation which moves the skiers arms, so it look like they are skiing    
+Acceptance Criteria 2: Make the animation loop seamlessly    
 Status: Reece  
 
 ***
