@@ -820,7 +820,7 @@ Status: Luke
 
 ***
 
-### As Steve i want there to be a raining effect on the rafting game mode so that the it looks like i am in the in the center of a rain forest  
+As Steve i want there to be a raining effect on the rafting game mode so that the it looks like i am in the in the center of a rain forest  
 Estimated Time: 2 hours  
 Acceptance Criteria 1:  
 Acceptance Criteria 2:  
