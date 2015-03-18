@@ -779,18 +779,17 @@ Status: Adam
 
 ***
 
-### Animate skier NPC  
+### As Steve I want the skiers to have at least simple animations to make the game seem more realistic     
 Estimated Time: 4 hours    
-Acceptance Criteria 1: Animate Skier  
-Acceptance Criteria 2:   
+Acceptance Criteria 1: Have an animation which moves the skiers arms, so it look like they are skiing
+Acceptance Criteria 2: Make the animation loop seamlessly
 Status: Reece  
 
 ***
 
-Texturing Skiers  
+### As Steve I want the skiers to look human so that the game is more immersive  
 Estimated Time: 2 hours   
-Acceptance Criteria 1:   
-Acceptance Criteria 2:   
+Acceptance Criteria 1: Add textures to the entire skier    
 Status: Reece  
 
 ***
