@@ -714,26 +714,31 @@ S2W3 tasks
 
 ***
 
-### As Steve i want there to be a water rafting game mode so that i can pretend that i am white water rafting   
+### As Steve I want there to be a water rafting game mode so that I can pretend that I am white water rafting   
 Estimated Time: 2 hours     
-Acceptance Criteria 1: Rafting Scene put together  
-Acceptance Criteria 2:  
+Acceptance Criteria 1: Rafting Scene put together    
+Acceptance Criteria 2: Water Mesh generator prefab placed in scene  
+Acceptance Criteria 3: Obstacle generation prefab added and placed within the scene  
+Acceptance Criteria 4: GUI prefab added to the scene with the required game objects linked  
+Acceptance Criteria 5: NPC Spawner added to the scene  
+Acceptance Criteria 6: NavMesh grid baked so that NPC's can navigate  
 Status: Thomas  
 
 ***
 
-### As Steve i want the rafting mode to have a GUI providing vital information so that i can easily see my current speed and score   
+### As Steve I want the rafting mode to have a GUI providing vital information so that I can easily see my current speed and score   
 Estimated Time: 2 hours  
-Acceptance Criteria 1: Players Speed is displayed  
-Acceptance Criteria 2: Players Score is displayed  
-Acceptance Criteria 3: Amount of Obstacles hit   
-Acceptance Criteria 4: GUI Text is Large and BOLD,so that it is easy to see  
-Acceptance Criteria 5: Working GUI prefab created which can be used in both modes  
+Acceptance Criteria 1: Players current speed is displayed  
+Acceptance Criteria 2: Players current score is displayed  
+Acceptance Criteria 3: Players distance travelled is displayed  
+Acceptance Criteria 4: Amount of Obstacles hit   
+Acceptance Criteria 5: GUI Text is Large and BOLD,so that it is easy to see  
+Acceptance Criteria 6: Working GUI prefab created which can be used in both modes  
 Status: Thomas  
 
 ***
 
-### As Steve i want non-playable characters to spawn which act as obstacles for the player so that i have a challenging opponent to dodge   
+### As Steve I want non-playable characters to spawn which act as obstacles for the player so that I have a challenging opponent to dodge   
 Estimated Time: 2 hours   
 Acceptance Criteria 1: NPC's spawn and move forwards  
 Acceptance Criteria 2: NPC's do not collide with obstacles  
@@ -742,7 +747,7 @@ Status: Thomas
 
 ***
 
-### "Port rafting mode prefabs over to skiing mode"  
+### As a Developer I want to use the same methods for game generation in the skiing mode as what was used within the rafting mode so that the game feels and performs better  
 Estimated Time: 2 hours  
 Acceptance Criteria 1: Mesh generation working in skiing mode  
 Acceptance Criteria 2: Obstacle generation working in skiing mode  
@@ -827,5 +832,4 @@ Acceptance Criteria 2:
 Status: Luke  
 
 ***
-
 
