@@ -795,30 +795,28 @@ Status: Reece
 
 ***
 
-### Movement needs completing and testing  
+As Steve I want the game to feature realistic movement
 Estimated Time: 5 hours   
-Acceptance Criteria 1:   
-Acceptance Criteria 2:   
-Status: luke  
 
 Task 1 - Complete Movement  
-Estimated Time: 1 hours   
-Acceptance Criteria 1:    
-Acceptance Criteria 2:   
-Status: luke  
+Estimated Time: 1 Hour
+Acceptance Criteria 1:   Player rotates when wheelchair is rotated
+Acceptance Criteria 2:   Player moves forwards when the wheelchair is closer to the kinect
+Acceptance Criteria 3:   Player moves backwards when the wheelchair is further away from the kinect
+Status: Luke  
 
 Task 2 - Testing movement  
 Estimated Time: 4 hours   
 Acceptance Criteria 1: Regression tests  
-Acceptance Criteria 2: test it always works   
-Status: luke  
+Acceptance Criteria 2: Test it always works   
+Status: Luke  
 
 ***
 
-### Raining Sound effect  
+As Emma I would like the game to feel realistic and have sounds like the ones I'm used to hearing outdoors. 
 Estimated Time: 1 hours  
-Acceptance Criteria 1:  
-Acceptance Criteria 2:  
+Acceptance Criteria 1:  Raining sound effect is clear
+Acceptance Criteria 2:  Raining sound effect is realistic
 Status: Luke  
 
 ***
@@ -830,6 +828,5 @@ Acceptance Criteria 2:
 Status: Luke  
 
 ***
-
 
 
