@@ -69,6 +69,7 @@ Status:\<Nathan\>
  
 As Steve I want there to be a water rafting game mode so that I can pretend that I am white water rafting   
 Estimated Time: 2 hours     
+
 Acceptance Criteria 1: Rafting Scene put together    
 Acceptance Criteria 2: Water Mesh generator prefab placed in scene  
 Acceptance Criteria 3: Obstacle generation prefab added and placed within the scene  
@@ -80,6 +81,7 @@ Status: \<Thomas\>
 ---
 
 As Dave I want the rafting mode to have a GUI providing vital information so that I can easily see my current speed and score and other stats    
+
 Estimated Time: 2 hours  
 Acceptance Criteria 1: Players current speed is displayed  
 Acceptance Criteria 2: Players current score is displayed  
@@ -94,6 +96,7 @@ Status: \<Thomas\>
 ---
 
 As Steve I want non-playable characters to spawn randomly around the map so that I have a challenging opponents to dodge   
+
 Estimated Time: 2 hours   
 Acceptance Criteria 1: NPC's spawn using the NavMeshNPC prefab in a random position then move forwards  
 Acceptance Criteria 2: NPC's only spawn within the NavMeshGrid   
@@ -103,6 +106,7 @@ Status: \<Thomas\>
 ---
 
 As a Developer I want to use the same methods for game generation in the skiing mode as what was used within the rafting mode so that the game feels and performs better  
+
 Estimated Time: 2 hours  
 Acceptance Criteria 1: Mesh generation working in skiing mode  
 Acceptance Criteria 2: Obstacle and NPC generation working in skiing mode  
@@ -115,6 +119,7 @@ Status: \<Thomas\>
 
 As Emma I want there to be power ups that i can collect that are rewarding so that i am not just dodging obstacles  
 Estimated Time: 1 hours     
+
 Acceptance Criteria 1: + 5 Speed Power up added   
 Acceptance Criteria 2: + 100 Points power up added   
 Acceptance Criteria 3: Power-ups spawn randomly around the game scene  
@@ -125,6 +130,7 @@ Status: \<Thomas\>
 ---
 
 As Emma I want all scenes linked to start Level to eliminate the need for extra menus and make learning more seamless.    
+
 Estimated Time: 2 hours    
 Acceptance Criteria 1: scenes linked to start menu   
 Acceptance Criteria 2: correct scenes linked from corresponding doors   
@@ -152,6 +158,7 @@ Status: \<Reece\>
 ---
 
 As Steve I want the skiers to look human so that the game is more immersive  
+
 Estimated Time: 2 hours   
 Acceptance Criteria 1: Add textures to the entire skier    
 Status: \<Reece\>  
@@ -178,6 +185,7 @@ Status: \<Luke\>
 
 As Emma I would like the game to feel realistic and have sounds like the ones I'm used to hearing outdoors. 
 Estimated Time: 1 hours  
+
 Acceptance Criteria 1:  Raining sound effect is clear  
 Acceptance Criteria 2:  Raining sound effect is realistic  
 Status: \<Luke\>  
@@ -185,6 +193,7 @@ Status: \<Luke\>
 ---
 
 As Steve I want there to be a raining effect on the rafting game mode so that the it looks like i am in the in the center of a rain forest  
+
 Estimated Time: 2 hours  
 Acceptance Criteria 1:  Effect looks realistic  
 Acceptance Criteria 2:  Doesn't obscure screen too much  
