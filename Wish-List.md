@@ -709,6 +709,15 @@ As an individual with competitive friends a Score saving system is required in o
 * Status:\<Luke\> 
 
 ---  
+Week 1 Completed stuffs  
+As Steve I want NPC ski’ers to be dynamic and randomly spawn so that the game is challenging and differant each time I play  
+
+Estimated time: 4 hours  
+Acceptance criteria: NPC’s Spawn in random positions and ski forward  
+Acceptance criteria: When colliding with the NPC the player is slowed by 1.0f  
+Acceptance criteria: NPC’s navigate around other objects, and dont collide.  
+Acceptance criteria: NPC’s attempt to allays be in front on the same axis as the player  
+Status = Accepted  
 
 S2W3 tasks
 
@@ -720,29 +729,31 @@ Acceptance Criteria 1: Rafting Scene put together
 Acceptance Criteria 2: Water Mesh generator prefab placed in scene  
 Acceptance Criteria 3: Obstacle generation prefab added and placed within the scene  
 Acceptance Criteria 4: GUI prefab added to the scene with the required game objects linked  
-Acceptance Criteria 5: NPC Spawner added to the scene  
+Acceptance Criteria 5: NPC Spawners (Obstacle and npc) added to the scene  
 Acceptance Criteria 6: NavMesh grid baked so that NPC's can navigate  
 Status: Thomas  
 
 ***
 
-### As Steve I want the rafting mode to have a GUI providing vital information so that I can easily see my current speed and score   
+### As Dave I want the rafting mode to have a GUI providing vital information so that I can easily see my current speed and score   
 Estimated Time: 2 hours  
 Acceptance Criteria 1: Players current speed is displayed  
 Acceptance Criteria 2: Players current score is displayed  
-Acceptance Criteria 3: Players distance travelled is displayed  
-Acceptance Criteria 4: Amount of Obstacles hit   
-Acceptance Criteria 5: GUI Text is Large and BOLD,so that it is easy to see  
-Acceptance Criteria 6: Working GUI prefab created which can be used in both modes  
+Acceptance Criteria 3: Players distance traveled is displayed  
+Acceptance Criteria 4: Current Time Played is displayed  
+Acceptance Criteria 5: Amount of Obstacles hit   
+Acceptance Criteria 6: All Text updates when values change and display the correct value     
+Acceptance Criteria 7: GUI Text is Large and BOLD,so that it is easy to see  
+Acceptance Criteria 8: Working GUI prefab created which can be used in both modes  
 Status: Thomas  
 
 ***
 
-### As Steve I want non-playable characters to spawn which act as obstacles for the player so that I have a challenging opponent to dodge   
+### As Steve I want non-playable characters to spawn randomly around the map so that I have a challenging opponent to dodge   
 Estimated Time: 2 hours   
-Acceptance Criteria 1: NPC's spawn and move forwards  
-Acceptance Criteria 2: NPC's do not collide with obstacles  
-Acceptance Criteria 3: 
+Acceptance Criteria 1: NPC's spawn using the NavMeshNPC prefab in a random position then move forwards  
+Acceptance Criteria 2: NPC's only spawn within the NavMeshGrid   
+Acceptance Criteria 3: NPC's Spawn every X(10 currently but must be easily changeable) amount of seconds  
 Status: Thomas  
 
 ***
@@ -750,18 +761,19 @@ Status: Thomas
 ### As a Developer I want to use the same methods for game generation in the skiing mode as what was used within the rafting mode so that the game feels and performs better  
 Estimated Time: 2 hours  
 Acceptance Criteria 1: Mesh generation working in skiing mode  
-Acceptance Criteria 2: Obstacle generation working in skiing mode  
+Acceptance Criteria 2: Obstacle and NPC generation working in skiing mode  
 Acceptance Criteria 3: Working GUI prefab added to skiing mode  
 Status: Thomas  
 
-
 ***
 
-### As Emma I want an Endless mode Implemented to allow me to learn at my own pace.
-Estimated Time: 2 hours   
-Acceptance Criteria 1: No limit to the length of each level 
-Acceptance Criteria 2: linked to the correct start points 
-Status: Adam      
+### As Emma I want there to be power ups that i can collect that are rewarding so that i am not just dodging obstacles  
+Estimated Time: 1 hours     
+Acceptance Criteria 1: + 5 Speed Power up added   
+Acceptance Criteria 2: + 100 Points power up added   
+Acceptance Criteria 3: Power-ups spawn randomly around the game scene  
+Acceptance Criteria 4: When the player collides with the power up they gain its affect and the power up de-spawns   
+Status: Thomas      
 
 ***
 
