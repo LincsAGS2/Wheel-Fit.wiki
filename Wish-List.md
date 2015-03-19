@@ -757,26 +757,29 @@ Status: Thomas
 
 ***
 
-### Endless mode Implemented  
+### As Emma I want an Endless mode Implemented to allow me to learn at my own pace.
 Estimated Time: 2 hours   
-Acceptance Criteria 1:  
-Acceptance Criteria 2:  
+Acceptance Criteria 1: No limit to the length of each level 
+Acceptance Criteria 2: linked to the correct start points 
 Status: Adam      
 
 ***
 
-### Link Scenes to start Level   
+### As Emma I want all scenes linked to start Level to eliminate the need for extra menus and make learning more seamless.    
 Estimated Time: 2 hours    
-Acceptance Criteria 1:   
-Acceptance Criteria 2:   
+Acceptance Criteria 1: scenes linked to start menu   
+Acceptance Criteria 2: correct scenes linked from corresponding doors   
 Status: Adam  
 
 ***
 
-### NPC kayak [Linky to image](https://www.canoekayak.co.uk/Articles/The-Best-Canoes-Kayaks-and-Paddling-Gear-of-the-Year---The--2012-Canoe-and-Kayak-UK-Awards/_ft935_tp27_cat9)
+### As Dave I want a relatively realistic NPC kayak models to add realism to the game and increase difficulty. [Link to image](https://www.canoekayak.co.uk/Articles/The-Best-Canoes-Kayaks-and-Paddling-Gear-of-the-Year---The--2012-Canoe-and-Kayak-UK-Awards/_ft935_tp27_cat9)
+
 Estimated Time: 4 hours    
 Acceptance Criteria 1: Kayak Model  
-Acceptance Criteria 2: Person inside  
+Acceptance Criteria 2: 1000 polys
+Acceptance Criteria 3: Person inside  
+Acceptance Criteria 4: include paddle  
 Status: Adam   
 
 ***
@@ -832,4 +835,3 @@ Acceptance Criteria 2:  Doesn't obscure screen too much
 Status: Luke  
 
 ***
-
