@@ -474,6 +474,15 @@ As Steve a Score saving system would be great so I can challenge myself and othe
  * Regression Test: re-orders leader/score board when a new score is added and that is higher than another score 
  * Status: \<Accepted\>
 
+As Steve I want NPC ski’ers to be dynamic and randomly spawn so that the game is challenging and differant each time I play  
+
+Estimated time: 4 hours  
+ * Acceptance criteria: NPC’s Spawn in random positions and ski forward  
+ * Acceptance criteria: When colliding with the NPC the player is slowed by 1.0f  
+ * Acceptance criteria: NPC’s navigate around other objects, and dont collide.  
+ * Acceptance criteria: NPC’s attempt to allays be in front on the same axis as the player  
+ * Status: \<Accepted\>  
+
 ---
 
 **sprint 2 week 2**
