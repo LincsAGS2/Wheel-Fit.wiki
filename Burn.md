@@ -34,7 +34,7 @@ Note: Do not be tempted to move any stories into the next sprint before they hav
 * Week 0 - 120 (including meetings & scrum masters allocated hours) 
 * Week 1 - 80 (40 hours of work accepted, 8 per team member (including meetings and scrum time)
 * Week 2 - 44 (36 hours of work accepted, 8 per team member (including meetings and scrum time)
-* Week 3 - 8  (36 hours of work accepted, 8 hours per member (including scrum master)
+* Week 3 - 8  (41 hours of tasks, 36 hours of work accepted, 8 hours per member (including scrum master)
 
 
 ######Sprint 3
