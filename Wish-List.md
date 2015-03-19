@@ -735,7 +735,7 @@ Status: Thomas
 
 ***
 
-### As Dave I want the rafting mode to have a GUI providing vital information so that I can easily see my current speed and score   
+### As Dave I want the rafting mode to have a GUI providing vital information so that I can easily see my current speed and score and other stats    
 Estimated Time: 2 hours  
 Acceptance Criteria 1: Players current speed is displayed  
 Acceptance Criteria 2: Players current score is displayed  
@@ -749,7 +749,7 @@ Status: Thomas
 
 ***
 
-### As Steve I want non-playable characters to spawn randomly around the map so that I have a challenging opponent to dodge   
+### As Steve I want non-playable characters to spawn randomly around the map so that I have a challenging opponents to dodge   
 Estimated Time: 2 hours   
 Acceptance Criteria 1: NPC's spawn using the NavMeshNPC prefab in a random position then move forwards  
 Acceptance Criteria 2: NPC's only spawn within the NavMeshGrid   
@@ -763,6 +763,8 @@ Estimated Time: 2 hours
 Acceptance Criteria 1: Mesh generation working in skiing mode  
 Acceptance Criteria 2: Obstacle and NPC generation working in skiing mode  
 Acceptance Criteria 3: Working GUI prefab added to skiing mode  
+Acceptance Criteria 4: Skiing mode obstacle prefabs updated to work with the new pathfinding    
+Acceptance Criteria 5: NPC pathfinding working within skiing mode    
 Status: Thomas  
 
 ***
@@ -772,7 +774,8 @@ Estimated Time: 1 hours
 Acceptance Criteria 1: + 5 Speed Power up added   
 Acceptance Criteria 2: + 100 Points power up added   
 Acceptance Criteria 3: Power-ups spawn randomly around the game scene  
-Acceptance Criteria 4: When the player collides with the power up they gain its affect and the power up de-spawns   
+Acceptance Criteria 4: When the player collides with the power up they gain its affect and the power up de-spawns
+Acceptance Criteria 5: PowerUp spawner prefab created which can be used in both game modes easily    
 Status: Thomas      
 
 ***
