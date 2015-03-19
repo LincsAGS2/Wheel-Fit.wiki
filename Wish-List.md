@@ -797,16 +797,16 @@ Estimated Time: 2 hours
 Acceptance Criteria 1: Add textures to the entire skier    
 Status: Reece  
 
-***
+***  
 
-As Steve I want the game to feature realistic movement
+As Steve I want the game to feature realistic movement  
 Estimated Time: 5 hours   
 
 Task 1 - Complete Movement  
-Estimated Time: 1 Hour
-Acceptance Criteria 1:   Player rotates when wheelchair is rotated
-Acceptance Criteria 2:   Player moves forwards when the wheelchair is closer to the kinect
-Acceptance Criteria 3:   Player moves backwards when the wheelchair is further away from the kinect
+Estimated Time: 1 Hour  
+Acceptance Criteria 1:   Player rotates when wheelchair is rotated  
+Acceptance Criteria 2:   Player moves forwards when the wheelchair is closer to the kinect  
+Acceptance Criteria 3:   Player moves backwards when the wheelchair is further away from the kinect  
 Status: Luke  
 
 Task 2 - Testing movement  
@@ -819,16 +819,16 @@ Status: Luke
 
 As Emma I would like the game to feel realistic and have sounds like the ones I'm used to hearing outdoors. 
 Estimated Time: 1 hours  
-Acceptance Criteria 1:  Raining sound effect is clear
-Acceptance Criteria 2:  Raining sound effect is realistic
+Acceptance Criteria 1:  Raining sound effect is clear  
+Acceptance Criteria 2:  Raining sound effect is realistic  
 Status: Luke  
 
 ***
 
-As Steve i want there to be a raining effect on the rafting game mode so that the it looks like i am in the in the center of a rain forest  
+As Steve I want there to be a raining effect on the rafting game mode so that the it looks like i am in the in the center of a rain forest  
 Estimated Time: 2 hours  
-Acceptance Criteria 1:  
-Acceptance Criteria 2:  
+Acceptance Criteria 1:  Effect looks realistic  
+Acceptance Criteria 2:  Doesn't obscure screen too much  
 Status: Luke  
 
 ***
