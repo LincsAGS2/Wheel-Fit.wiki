@@ -11,6 +11,7 @@ Status should show either:
 
 ---
 As Ann, I would like a 3D model for each of the two in game power ups. 
+
 Estimated Time: 2 hours
 * Acceptance Criteria 1: Model for Speed up power up 
 * Acceptance Criteria 2: Model for Points/score up power up 
