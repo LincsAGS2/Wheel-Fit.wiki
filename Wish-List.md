@@ -729,27 +729,6 @@ Status: Luke
  
 ***
 
-Nathan?  
-
-Speed Powerup model  
-Estimated Time: 2 hour  
-
-***
-
-Points powerup model  
-Estimated Time: 2 hour   
-
-***
-
-Turn all Blender models to Maya models  
-Estimated Time: 2 hours  
-
-***
-
-Snow Drift Model   
-Estimated Time: 2 hours  
-
-***
 
 Alex?  
 
