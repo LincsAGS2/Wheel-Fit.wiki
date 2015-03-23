@@ -728,3 +728,108 @@ Acceptance Criteria 2: Test it always works
 Status: Luke  
  
 ***
+
+Nathan?  
+
+Speed Powerup model  
+Estimated Time: 2 hour  
+
+***
+
+Points powerup model  
+Estimated Time: 2 hour   
+
+***
+
+Turn all Blender models to Maya models  
+Estimated Time: 2 hours  
+
+***
+
+Snow Drift Model   
+Estimated Time: 2 hours  
+
+***
+
+Alex?  
+
+Skiing Mode GUI Images  
+Estimated Time: 2 hour  
+Top Panel Image  
+Obstacles Panel Image  
+Speed Panel  
+
+***
+
+Water Rafting Mode  GUI Images  
+Estimated Time: 2 hour  
+Top Panel Image  
+Obstacles Panel Image  
+Speed Panel
+
+***
+
+Skiing mode Splash Effect Image   
+Estimated Time: 2 hour  
+
+***
+
+Rafting  mode Splash Effect Image 
+Estimated Time: 2 hour
+
+*** 
+
+Thomas E?  
+Implement sounds in Skiing mode   
+Estimated Time: 4 hour  
+Task 1  
+Estimated Time: 2 hour  
+   Create Background music  
+   Create collision sound effect  
+   Create power-up sound effect  
+Task 2  
+Estimated Time: 2 hour
+   Implement the sounds above  
+
+Implement sounds in Water Rafting mode  
+Estimated Time: 4 hour  
+Task 1 
+Estimated Time: 2 hour  
+   Create Background music  
+   Create collision sound effect  
+   Create power-up sound effect
+Task 2 
+Estimated Time: 2 hour  
+   Implement the sounds above  
+
+***
+
+Thomas F?  
+Fix the GUI  
+Estimated Time: 1 hour  
+
+***
+
+Bouncing / destruction on collision with obstacles  
+Estimated Time: 2 hour  
+
+***
+
+Loading Screen needs fixing  
+Estimated Time: 2 hour  
+
+***
+
+Put Raft + Skii models in  
+Estimated Time: 1 hour  
+
+***
+
+Will ???  
+Create Skiing Game SkyBoxes
+Estimated Time: 2 hour
+
+***
+
+Create Water Rafting Game SkyBoxes
+Estimated Time: 2 hour
