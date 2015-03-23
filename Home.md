@@ -2,6 +2,14 @@ Welcome to the Wheel-Fit wiki!
 
 Blogs - 
 
+* Thomas Fisher - [Link] (https://fis12266105.wordpress.com/)  
+* TomE - [Link] (https://thomasellisblog.wordpress.com/)  
+* AlexS - [Link] (https://wreckageuk.wordpress.com/)  
+* Nathan - [Link] (https://nathanjjohnsonblog.wordpress.com/)  
+
+
+*** OLD PEOPLE 
+
 Adam - [Link] (https://adamcane.com/blog/)
 
 Andrew - [Link](http://deathridgegames.blogspot.co.uk/)
@@ -12,9 +20,6 @@ Luke - [Link](https://lukewoodward10240738.wordpress.com/)
 
 Reece - [Link](https://reececooke.wordpress.com/)
 
-Tom - [Link] (https://fis12266105.wordpress.com/)
-
-Nathan - [Link] (https://nathanjjohnsonblog.wordpress.com/)
 
 
 
