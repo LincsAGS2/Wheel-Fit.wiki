@@ -38,5 +38,7 @@ Estimated Time: 2 hours
 * Acceptance Criteria 2: Model is saved and exported in correct format 
 * Acceptance Criteria 3: Model must be under 500 polygons 
 
+Status: \<Nathan\>
+
 
 ***
