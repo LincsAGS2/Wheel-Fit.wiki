@@ -17,8 +17,8 @@ Status should show either:
 
 ***
 
-As Ann, I would like a 3D model for each of the two in game power ups. 
-Estimated Time: 4 hours
+As Ann, I would like a 3D model for each of the two in game power ups.  
+Estimated Time: 4 hours  
 * Acceptance Criteria 1: Model for Speed up power up 
 * Acceptance Criteria 2: Model for Points/score up power up 
 * Acceptance Criteria 3: Models must be under 500 polygons 
@@ -90,6 +90,33 @@ Estimated Time: 1 hour
 * Acceptance Criteria 5: Skier model scaled to a suitable size and positioned accordingly      
 * Acceptance Criteria 6: Skier mode collisions added and tested  
 Status: Thomas  
+
+***
+
+As the developer I want to improve on the to reflect more of the separate game modes  
+Estimated Time: 4 hours  
+* Acceptance Criteria: create music for Skiing level  
+* Acceptance Criteria: create music for water Raft level  
+* Acceptance Criteria: Place music within the project so that there are accessible   
+* Acceptance Criteria: Music is clear  
+Status: Tom E    
+
+***
+
+As the developer I want to add more sound effect to reflect the improvements for the levels  
+Estimated Time: 2 hours    
+* Acceptance Criteria: create sound effects for the improvements added  
+* Acceptance Criteria: Sound effect are clear  
+Status: Tom E  
+
+***
+
+As Ann I want to have ambiance sound within the game to add to the immersion  
+Estimated Time: 2 hours  
+* Acceptance Criteria: create running water for water level  
+* Acceptance Criteria: create backdrop rain-forest ambiance for water level  
+* Acceptance Criteria: edit both running water and backdrop to create ambiance  
+Status: Tom E   
 
 ***
 
