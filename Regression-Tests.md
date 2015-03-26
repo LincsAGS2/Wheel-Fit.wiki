@@ -24,3 +24,11 @@ test for level loading
 Result: outcome as expected - requires more merges
 --------------------------------------------------------------------------------------------------------------
 
+NPC / Obstacle / Powerup Spawners
+Auto matic In editor Debug display
+
+red lines display the spawn range of the spawners
+Debug.log displays how many of each type has been spawned
+
+Predicted result from spawners:
+They spawn each type of spawn on a set time ( declared in the editor ), no NPC / Obstacle / Powerup  spawn outside of the displayed spawn zone, and none of them overlap
