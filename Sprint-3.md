@@ -128,7 +128,7 @@ Status: Tom E
 Estimated Time: 2 hour  
 * Acceptance criteria 1: Skybox should look like a mountain range in the distance.  
 * Acceptance criteria 2: Skybox should be set in the daytime.  
-Status: Will
+Status: Will  
 
 ***
 
@@ -137,7 +137,10 @@ Estimated Time: 2 hour
 * Acceptance criteria 1: Skybox should be fitting for the water rafting scene.  
 * Acceptance criteria 2: Skybox should be set at night.  
 * Acceptance criteria 3: Rainfall should be visible over skybox.  
-Status: Will 
+Status: Will  
+
+***
+
 ### Critical Tasks 
  
 ***
