@@ -46,7 +46,7 @@ Note: Do not be tempted to move any stories into the next sprint before they hav
 
 38 hours a week 
 * Week 0 - 46 Hours of work created 
-* Week 1 - ? (? hours of work accepted, 8 per team member (including meetings and scrum time)
+* Week 1 - 32 (14 hours of work accepted, 8 per team member (including meetings and scrum time)
 * Week 2 - 
 * Week 3 - 
 ...
