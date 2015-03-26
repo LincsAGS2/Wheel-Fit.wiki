@@ -754,9 +754,11 @@ Estimated Time: 2 hour
 
 
 
-Will ???  
-Create Skiing Game SkyBoxes
-Estimated Time: 2 hour
+As [NAME] I want the skiing game to have a fitting skybox so that it feels like I'm really skiing down a slope in the mountains. 
+Create Skiing Game SkyBoxes  
+Estimated Time: 2 hour  
+Acceptance criteria 1: Skybox should look like a mountain range in the distance.  
+Acceptance criteria 1: Skybox should be set in the daytime.  
 Status: Will
 
 ***
