@@ -754,8 +754,7 @@ Estimated Time: 2 hour
 
 
 
-As [NAME] I want the skiing game to have a fitting skybox so that it feels like I'm really skiing down a slope in the mountains. 
-Create Skiing Game SkyBoxes  
+As Ann I want the skiing game to have a fitting skybox so that it feels like I'm really skiing down a slope in the mountains.  
 Estimated Time: 2 hour  
 Acceptance criteria 1: Skybox should look like a mountain range in the distance.  
 Acceptance criteria 1: Skybox should be set in the daytime.  
@@ -763,9 +762,11 @@ Status: Will
 
 ***
 
-Create Water Rafting Game SkyBoxes
-Estimated Time: 2 hour
-Status: Will
+As Ann I want the rafting game to have a fitting skybox so that it feels like I'm really going rafting.  
+Estimated Time: 2 hour  
+Acceptance criteria 1: Skybox should be fitting for the water rafting scene.  
+Acceptance criteria 1: Skybox should be set at night.  
+Status: Will  
 
 Things needed to be converted  
 
