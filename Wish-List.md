@@ -25,7 +25,7 @@ Things needed to be converted
 ***
 
 Sound effects on collision  
-Estimated Time:  hour
+Estimated Time:  hour  
 Acceptance Criteria 1:  
 Acceptance Criteria 2:  
 Acceptance Criteria 3: 
@@ -34,7 +34,7 @@ Status:
 ***
 
 Additional Obstacles  
-Estimated Time:  hour
+Estimated Time:  hour  
 Acceptance Criteria 1:  
 Acceptance Criteria 2:  
 Acceptance Criteria 3: 
@@ -43,7 +43,7 @@ Status:
 ***
 
 Rain effect added ( already made)  
-Estimated Time:  hour
+Estimated Time:  hour  
 Acceptance Criteria 1:  
 Acceptance Criteria 2:  
 Acceptance Criteria 3: 
@@ -52,7 +52,7 @@ Status:
 ***
 
 Time limit needed on game modes  
-Estimated Time:  hour
+Estimated Time:  hour  
 Acceptance Criteria 1:  
 Acceptance Criteria 2:  
 Acceptance Criteria 3: 
@@ -61,7 +61,7 @@ Status:
 ***
 
 Obstacle spawn rate increased based upon players movement speed 
-Estimated Time:  hour
+Estimated Time:  hour  
 Acceptance Criteria 1:  
 Acceptance Criteria 2:  
 Acceptance Criteria 3: 
@@ -70,7 +70,7 @@ Status:
 ***
 
 Additional Obstacles models added to the spawners with there collisions created
-Estimated Time:  hour
+Estimated Time:  hour  
 Acceptance Criteria 1:  
 Acceptance Criteria 2:  
 Acceptance Criteria 3: 
