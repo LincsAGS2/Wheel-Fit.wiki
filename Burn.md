@@ -38,4 +38,15 @@ Note: Do not be tempted to move any stories into the next sprint before they hav
 
 
 ######Sprint 3
+
+...the same thing... 
+* Week 0 - <-- initial estimate of work
+* Week 1 - <-- work remaining at end of 1st week
+* Week 2 - and so on...
+
+38 hours a week 
+* Week 0 - 46 Hours of work created 
+* Week 1 - ? (? hours of work accepted, 8 per team member (including meetings and scrum time)
+* Week 2 - 
+* Week 3 - 
 ...
