@@ -71,7 +71,8 @@ Status: Thomas
 ***
 
 As Emma i want the players avatar to be a rafter in the water game and a skier in the skiing game so that it is easy to tell which game mode i am playing as well as increasing immersion.   
-Estimated Time: 2 hour   
+Estimated Time: 2 hour  
+ 
 Task 1  
 Estimated Time: 1 hour   
 * Acceptance Criteria 1: Raft model added to water rafting mode   
@@ -80,7 +81,8 @@ Estimated Time: 1 hour
 * Acceptance Criteria 4: Kayak model added to the NPC's on the water rafting mode   
 * Acceptance Criteria 5: Kayak model scaled to a suitable size and positioned accordingly      
 * Acceptance Criteria 6: Kayak mode collisions added and tested  
-Status: Thomas    
+Status: Thomas   
+ 
 Task 2  
 Estimated Time: 1 hour    
 * Acceptance Criteria 1: Skier model added to Skiing game mode   
