@@ -43,7 +43,7 @@ Estimated Time: 2 hours
 Status: Nathan  
  
 ***
-As Steve i want the games interface to be clear but not to obstructive of the view so that i can easily see the information required to play the game.
+As Steve i want the games interface to be clear but not to obstructive of the view so that i can easily see the information required to play the game.  
 Estimated Time: 1 hour  
 * Acceptance Criteria 1: Players distance changed from Miles to Metres    
 * Acceptance Criteria 2: Players speed updates based upon the obstacle speed    
