@@ -2,7 +2,6 @@ Put all new User Stories here first and format as below.
 
 Any member of the team can add new stories to this page.
 
-
 ---
 
 Story = As a (role), I want (something), so that (benefit)
@@ -19,33 +18,6 @@ https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet
 ---
 
 Ready Stories
----
-
-As the developer I want to improve on the to reflect more of the separate game modes
-Estimated Time: 4 hours
-	*Acceptance Criteria: create music for Skiing level
-	*Acceptance Criteria: create music for water Raft level
-	*Acceptance Criteria: Place music within the project so that there are accessible 
-	*Acceptance Criteria: Music is clear
- Status: <Tom E>
-
-As the developer I want to add more sound effect to reflect the improvements for the levels
-Estimated Time: 2 hours
-
-	*Acceptance Criteria: create sound effects for the improvements added
-	*Acceptance Criteria: Sound effect are clear
-Status: <Tom E>
-
- Acceptance Criteria: edit both running water and backdrop to create
-
-As Ann I want to have ambiance sound within the game to add to the immersion
-Estimated Time: 2 hours
-	*Acceptance Criteria: create running water for water level
-	*Acceptance Criteria: create backdrop rain-forest ambiance for water level
-	*Acceptance Criteria: edit both running water and backdrop to create ambiance
-Status: <Tom E>
-
-
 ---
 
 As a gamer I would like an intuitive and easy to use control system that allows me to pick up the game and play whenever I want
@@ -797,32 +769,56 @@ Things needed to be converted
 
 ***
 
-Sound effects on collision 
+Sound effects on collision  
 Estimated Time:  hour
+Acceptance Criteria 1:  
+Acceptance Criteria 2:  
+Acceptance Criteria 3: 
 Status:  
 
 ***
 
 Additional Obstacles  
 Estimated Time:  hour
+Acceptance Criteria 1:  
+Acceptance Criteria 2:  
+Acceptance Criteria 3: 
 Status:  
 
 ***
 
 Rain effect added ( already made)  
 Estimated Time:  hour
+Acceptance Criteria 1:  
+Acceptance Criteria 2:  
+Acceptance Criteria 3: 
 Status:  
 
 ***
 
 Time limit needed on game modes  
 Estimated Time:  hour
+Acceptance Criteria 1:  
+Acceptance Criteria 2:  
+Acceptance Criteria 3: 
 Status:  
 
 ***
 
 Obstacle spawn rate increased based upon players movement speed 
 Estimated Time:  hour
+Acceptance Criteria 1:  
+Acceptance Criteria 2:  
+Acceptance Criteria 3: 
+Status:  
+
+***
+
+Additional Obstacles models added to the spawners with there collisions created
+Estimated Time:  hour
+Acceptance Criteria 1:  
+Acceptance Criteria 2:  
+Acceptance Criteria 3: 
 Status:  
 
 ***
