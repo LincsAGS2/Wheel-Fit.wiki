@@ -1,3 +1,10 @@
+User Stories from sprint 2 go below once approved by the group
+
+(i.e. it has been agreed that all acceptance criteria have been met).
+
+Only the Scrum Master should edit this page.
+
+###Sprint 3 week 1  
 
 **As Steve i want the games interface to be clear but not to obstructive of the view so that i can easily see the information required to play the game.**  
 Estimated Time: 1 hour  
