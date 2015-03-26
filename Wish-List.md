@@ -757,7 +757,7 @@ Estimated Time: 2 hour
 As Ann I want the skiing game to have a fitting skybox so that it feels like I'm really skiing down a slope in the mountains.  
 Estimated Time: 2 hour  
 Acceptance criteria 1: Skybox should look like a mountain range in the distance.  
-Acceptance criteria 1: Skybox should be set in the daytime.  
+Acceptance criteria 2: Skybox should be set in the daytime.  
 Status: Will
 
 ***
@@ -765,7 +765,8 @@ Status: Will
 As Ann I want the rafting game to have a fitting skybox so that it feels like I'm really going rafting.  
 Estimated Time: 2 hour  
 Acceptance criteria 1: Skybox should be fitting for the water rafting scene.  
-Acceptance criteria 1: Skybox should be set at night.  
+Acceptance criteria 2: Skybox should be set at night.  
+Acceptance criteria 3: Rainfall should be visible over skybox.  
 Status: Will  
 
 Things needed to be converted  
