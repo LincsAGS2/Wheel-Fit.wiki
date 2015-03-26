@@ -22,8 +22,8 @@ Estimated Time: 4 hours
 * Acceptance Criteria 1: Model for Speed up power up 
 * Acceptance Criteria 2: Model for Points/score up power up 
 * Acceptance Criteria 3: Models must be under 500 polygons 
-* Acceptance Criteria 4: Models to be exported in correct format in order to be easily added to scene 
-Status: Nathan
+* Acceptance Criteria 4: Models to be exported in correct format in order to be easily added to scene  
+Status: Nathan  
 
 ***
 
@@ -31,7 +31,7 @@ As Steve I would like all models to be added to scene easily and successfully in
 Estimated Time: 2 hours  
 * Acceptance Criteria 1: Turn all current Blender models from the obj format into FBX in order to make adding them to unity much easier 
 * Acceptance Criteria 2: All files are formatted in FBX without deformation or distortion to the model itself  
-Status: Nathan
+Status: Nathan  
 
 ***
 
@@ -39,15 +39,15 @@ As Ann I would like a more realistic 3D snow drift obstacle to dodge whilst play
 Estimated Time: 2 hours  
 * Acceptance Criteria 1: Model resembles realistic snow drift 
 * Acceptance Criteria 2: Model is saved and exported in correct format 
-* Acceptance Criteria 3: Model must be under 500 polygons 
-Status: Nathan
+* Acceptance Criteria 3: Model must be under 500 polygons  
+Status: Nathan  
  
 ***
 As Steve i want the games interface to be clear but not to obstructive of the view so that i can easily see the information required to play the game.
 Estimated Time: 1 hour  
-* Acceptance Criteria 1: Players distance changed from Miles to Metres  
-* Acceptance Criteria 2: Players speed updates based upon the obstacle speed  
-* Acceptance Criteria 3: Player starts off at 1 metre/second speed 
+* Acceptance Criteria 1: Players distance changed from Miles to Metres    
+* Acceptance Criteria 2: Players speed updates based upon the obstacle speed    
+* Acceptance Criteria 3: Player starts off at 1 metre/second speed   
 Status: Thomas  
 
 ***
@@ -65,23 +65,24 @@ As Ann I want the game mode selection to be set inside a shack where the players
 Estimated Time: 2 hour  
 * Acceptance Criteria 1: Colliers with triggers added to the doors within the shack    
 * Acceptance Criteria 2: Colliding with skiing door sens the player to the rafting game mode   
-* Acceptance Criteria 3: Colliding with rafting door sens the player to the rafting game mode 
-Status: Thomas  
+* Acceptance Criteria 3: Colliding with rafting door sens the player to the rafting game mode  
+Status: Thomas   
+
 ***
 
-As Emma i want the players avatar to be a rafter in the water game and a skier in the skiing game so that it is easy to tell which game mode i am playing as well as increasing immersion.  
-Estimated Time: 2 hour 
-Task 1 
-Estimated Time: 1 hour  
+As Emma i want the players avatar to be a rafter in the water game and a skier in the skiing game so that it is easy to tell which game mode i am playing as well as increasing immersion.   
+Estimated Time: 2 hour   
+Task 1  
+Estimated Time: 1 hour   
 * Acceptance Criteria 1: Raft model added to water rafting mode   
 * Acceptance Criteria 2: Raft mode model scaled to a suitable size and positioned accordingly      
 * Acceptance Criteria 3: Raft mode collisions added and tested  
 * Acceptance Criteria 4: Kayak model added to the NPC's on the water rafting mode   
 * Acceptance Criteria 5: Kayak model scaled to a suitable size and positioned accordingly      
-* Acceptance Criteria 6: Kayak mode collisions added and tested 
-Status: Thomas   
-Task 2 
-Estimated Time: 1 hour   
+* Acceptance Criteria 6: Kayak mode collisions added and tested  
+Status: Thomas    
+Task 2  
+Estimated Time: 1 hour    
 * Acceptance Criteria 1: Skier model added to Skiing game mode   
 * Acceptance Criteria 2: Skier mode model scaled to a suitable size and positioned accordingly        
 * Acceptance Criteria 3: Skiing mode collisions added and tested  
