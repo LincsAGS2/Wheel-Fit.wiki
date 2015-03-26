@@ -3,6 +3,25 @@ Put all new User Stories here first and format as below.
 Any member of the team can add new stories to this page.
 
 
+---
+
+Story = As a (role), I want (something), so that (benefit)
+* Estimated Time = [1|2|4|8]hrs
+* Acceptance Criteria 1 = How do we know the story is done?
+* Acceptance Criteria 2 = ...
+* etc...
+* Status = Pending
+
+---
+
+https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet
+
+---
+
+Ready Stories
+---
+
+
 As the developer I want to improve on the to reflect more of the separate game modes
 Estimated Time: 4 hours
 •	Acceptance Criteria: create music for Skiing level
@@ -27,23 +46,6 @@ Estimated Time: 2 hours
 Status: <Tom E>
 
 
----
-
-Story = As a (role), I want (something), so that (benefit)
-* Estimated Time = [1|2|4|8]hrs
-* Acceptance Criteria 1 = How do we know the story is done?
-* Acceptance Criteria 2 = ...
-* etc...
-* Status = Pending
-
----
-
-https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet
-
----
-
-Ready Stories
----
 ---
 
 As a gamer I would like an intuitive and easy to use control system that allows me to pick up the game and play whenever I want
