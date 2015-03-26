@@ -15,7 +15,7 @@ Status: Accepted -  Thomas
 
 ***
 
-**As Emma i want the obstacles to be destroyed when the player collides with them so that the obstacles do not seem to pass through the player**   
+**As Emma i want the obstacles to be destroyed when the player collides with them so that the obstacles do not look as if they pass through the player**   
 Estimated Time: 1 hour  
 * Acceptance Criteria 1: Obstacle is destroyed upon collision with the player   
 * Acceptance Criteria 2: Only the obstacle that collided with the player is destroyed   
