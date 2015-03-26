@@ -783,32 +783,73 @@ Estimated Time: 2 hour
 
 ***
 
-Thomas F?  
-Fix the GUI  
+As Steve i want the games interface to be clear but not to obstructive of the view so that i can easily see the information required to play the game.
 Estimated Time: 1 hour  
+Acceptance Criteria 1: Players distance changed from Miles to Metres  
+Acceptance Criteria 2: Players speed updates based upon the obstacle speed  
+Acceptance Criteria 3: Player starts off at 1 metre/second speed 
+Status: Thomas  
 
 ***
 
-Bouncing / destruction on collision with obstacles  
-Estimated Time: 2 hour  
-
-***
-
-Loading Screen needs fixing  
-Estimated Time: 2 hour  
-
-***
-
-Put Raft + Skii models in  
+As Emma i want the obstacles to be destroyed when the player collides with them so that the obstacles do not seem to pass through the player  
 Estimated Time: 1 hour  
+Acceptance Criteria 1: Obstacle is destroyed upon collision with the player   
+Acceptance Criteria 2: Only the obstacle that collided with the player is destroyed   
+Acceptance Criteria 3: Players avatar's alpha is lowered so that the avatar is slightly transparent   
+Acceptance Criteria 4: Player cannot collide with other obstacles for 2 seconds  
+Status: Thomas  
+
+***
+As Ann I want the game mode selection to be set inside a shack where the players avatar moves around to select which game mode to play so that the game selection process is engaging as well  
+Estimated Time: 2 hour  
+Acceptance Criteria 1: Colliers with triggers added to the doors within the shack    
+Acceptance Criteria 2: Colliding with skiing door sens the player to the rafting game mode   
+Acceptance Criteria 3: Colliding with rafting door sens the player to the rafting game mode 
+Acceptance Criteria 4: 
+Status: Thomas  
+***
+
+As Emma i want the players avatar to be a rafter in the water game and a skier in the skiing game so that it is easy to tell which game mode i am playing as well as increasing immersion.  
+Estimated Time: 2 hour 
+Task 1 
+Estimated Time: 1 hour  
+Acceptance Criteria 1: Raft model added to water rafting mode   
+Acceptance Criteria 2: Raft mode model scaled to a suitable size and positioned accordingly      
+Acceptance Criteria 3: Raft mode collisions added and tested  
+Acceptance Criteria 4: Kayak model added to the NPC's on the water rafting mode   
+Acceptance Criteria 5: Kayak model scaled to a suitable size and positioned accordingly      
+Acceptance Criteria 6: Kayak mode collisions added and tested  
+Task 2 
+Estimated Time: 1 hour   
+Acceptance Criteria 1: Skier model added to Skiing game mode   
+Acceptance Criteria 2: Skier mode model scaled to a suitable size and positioned accordingly        
+Acceptance Criteria 3: Skiing mode collisions added and tested  
+Acceptance Criteria 4: Skier model added to the NPC's on the skiing mode   
+Acceptance Criteria 5: Skier model scaled to a suitable size and positioned accordingly      
+Acceptance Criteria 6: Skier mode collisions added and tested  
+Status: Thomas  
 
 ***
 
 Will ???  
 Create Skiing Game SkyBoxes
 Estimated Time: 2 hour
+Status: Will
 
 ***
 
 Create Water Rafting Game SkyBoxes
 Estimated Time: 2 hour
+Status: Will
+
+Things needed to be converted  
+
+***
+
+Test kinect controls, in game  
+Test kinect controls, in the "menu"  
+Sound effects on collision  
+Additional Obstacles  
+Rain effect added ( already made)  
+Time limit needed on game modes  
