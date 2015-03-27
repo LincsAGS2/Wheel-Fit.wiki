@@ -77,3 +77,12 @@ Acceptance Criteria 3:
 Status:  
 
 ***
+
+Item pickup implemented
+Estimated Time:  hour  
+Acceptance Criteria 1:  
+Acceptance Criteria 2:  
+Acceptance Criteria 3: 
+Status:  
+
+***
