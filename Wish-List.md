@@ -52,6 +52,24 @@ Status:
 
 ***
 
+Background Image for Score Screen
+Estimated Time:  hour  
+Acceptance Criteria 1:  
+Acceptance Criteria 2:  
+Acceptance Criteria 3: 
+Status:  
+
+***
+
+Cheering sound for Score Screen
+Estimated Time:  hour  
+Acceptance Criteria 1:  
+Acceptance Criteria 2:  
+Acceptance Criteria 3: 
+Status:  
+
+***
+
 Item pickup implemented
 Estimated Time:  hour  
 Acceptance Criteria 1:  
