@@ -147,3 +147,11 @@ Acceptance Criteria 4: Delete no longer used scripts
 Status: Thomas Fisher  
 
 ***
+
+As Steve I want my score to be displayed at the end of the game so that I can see how well or badly I did.  
+Estimated Time: 2 hours  
+Acceptance Criteria 1: score correctly displayed after game has ended  
+Acceptance Criteria 2: returns the player to the main menu  
+Acceptance Criteria 3: Saved as a prefab  
+Acceptance Criteria 4: Background and sound place holder added ready to be changed  
+Status:Thomas Fisher  
