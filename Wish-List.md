@@ -22,6 +22,7 @@ Ready Stories
 
 Things needed to be converted  
 
+
 ***
 
 Sound effects on collision  
@@ -51,38 +52,80 @@ Status:
 
 ***
 
-Time limit needed on game modes  
-Estimated Time:  hour  
-Acceptance Criteria 1:  
-Acceptance Criteria 2:  
-Acceptance Criteria 3: 
-Status:  
-
-***
-
-Obstacle spawn rate increased based upon players movement speed 
-Estimated Time:  hour  
-Acceptance Criteria 1:  
-Acceptance Criteria 2:  
-Acceptance Criteria 3: 
-Status:  
-
-***
-
-Additional Obstacles models added to the spawners with there collisions created
-Estimated Time:  hour  
-Acceptance Criteria 1:  
-Acceptance Criteria 2:  
-Acceptance Criteria 3: 
-Status:  
-
-***
-
 Item pickup implemented
 Estimated Time:  hour  
 Acceptance Criteria 1:  
 Acceptance Criteria 2:  
 Acceptance Criteria 3: 
 Status:  
+
+***
+
+Clean up code
+Estimated Time:  hour  
+Acceptance Criteria 1: remove all code that's not needed  
+Acceptance Criteria 2:  
+Acceptance Criteria 3: 
+Status:  
+
+***
+
+As Emma I want there to be a verity of different obstacles on each game mode so that the game modes do not look the same  
+Estimated Time: 1 hour  
+Acceptance Criteria 1: Slalom Model added  
+Acceptance Criteria 2: <<< Other models which I cannot find anywhere in the project......  
+Acceptance Criteria 3: <<< Other models which I cannot find anywhere in the project......  
+Acceptance Criteria 4: NavMeshColliders added to each added model stated above  
+Acceptance Criteria 5: Additional Obstacles models added to the spawner's   
+Status:  
+
+***
+
+As Steve I want the power ups in-game to have there own unique models so they are easy to tell apart.  
+Estimated Time: 1 hour    
+Acceptance Criteria 1: Add Speed model   
+Acceptance Criteria 2: Add Points Model 
+Status: 
+
+### I am not sure who the scrum master is this week but can you please move the following tasks
+
+***
+
+As Steve I want the obstacle spawn rate to increase based upon my movement speed so that the faster I move the more challenging the game becomes. 
+Acceptance Criteria 1:  Both tasks completed   
+Estimated Time: 2 hour 
+ 
+Task 1 = Implement object spawn rate based on speed  
+Acceptance Criteria 1: Object spawn rate changes based upon player speed   
+Acceptance Criteria 2: Does not cause any FPS issues  
+Acceptance Criteria 1: Variables are easily editable in unity editor  
+Estimated Time: 1 hour    
+Status: Thomas Fisher     
+
+Task 2 = Test spawn rate speed  
+Acceptance Criteria 1: Test spawn rate speed  
+Acceptance Criteria 2: Ensure that there all ways a rout that can be taken  
+Acceptance Criteria 3: Use trial and error to get a good balance of spawn rate  
+Estimated Time: 1 hour    
+Status: Thomas Fisher   
+
+***
+
+As Ann I want there to be a time limit on each game mode so that I do not get over exhausted by playing for to long  
+Estimated Time: 2 hour  
+Acceptance Criteria 1: Time limit of x seconds implemented  
+Acceptance Criteria 2: Changeable variable inside unity editor used to set game time limit  
+Acceptance Criteria 3: Sends the player back to menu scene ( can be changed to leader board when implemented )  
+Status: Thomas Fisher 
+
+***
+
+As Steve I want the game to be as small as possible as I do not have much storage on my computer.  
+Estimated Time: 2 hour    
+Acceptance Criteria 1: Check for anything that's not been added to unity  
+Acceptance Criteria 2: Delete all unneeded assets   
+Acceptance Criteria 3: Delete no longer used scenes  
+Acceptance Criteria 4: Delete no longer used scripts  
+Status: Thomas Fisher  
 
 ***
