@@ -88,6 +88,32 @@ Status:
 
 ***
 
+Texture Goggles
+Estimated Time:  hour  
+Acceptance Criteria 1: 
+Acceptance Criteria 2:  
+Acceptance Criteria 3: 
+Status:  
+
+***
+
+Texture helmet
+Estimated Time:  hour  
+Acceptance Criteria 1: 
+Acceptance Criteria 2:  
+Acceptance Criteria 3: 
+Status:  
+
+***
+
+Texture kayak
+Estimated Time:  hour  
+Acceptance Criteria 1: 
+Acceptance Criteria 2:  
+Acceptance Criteria 3: 
+Status:  
+
+***
 As Emma I want there to be a verity of different obstacles on each game mode so that the game modes do not look the same  
 Estimated Time: 1 hour  
 Acceptance Criteria 1: Slalom Model added  
