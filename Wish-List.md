@@ -216,4 +216,8 @@ Estimated Time: 1 hour
 Status: Thomas Fisher     
 
 Task 2 = Test spawn rate speed  
-Acceptance Criteria 1: 
+Acceptance Criteria 1: Test spawn rate speed
+Acceptance Criteria 2: Ensure that there all ways a rout that can be taken
+Acceptance Criteria 3: Use trial and error to get a good balance of spawn rate
+Estimated Time: 1 hour
+Status: Thomas Fisher
