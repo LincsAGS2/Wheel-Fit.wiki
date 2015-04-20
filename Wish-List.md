@@ -185,21 +185,21 @@ Status:Thomas Fisher
 
 ***
 
-Test kinect in game scenes  
-Estimated Time:  hour  
+Test kinect in game scenes   
+Estimated Time: 4 hour  
 Acceptance Criteria 1:  
 Acceptance Criteria 2:  
 Acceptance Criteria 3: 
-Status: Thomas fisher
+Status: Thomas fisher  
 
 ***
 
-Test kinect movement in loading scene
-Estimated Time:  hour  
-Acceptance Criteria 1:  
-Acceptance Criteria 2:  
-Acceptance Criteria 3: 
-Status: Thomas fisher 
+Test kinect movement in loading scene  
+Estimated Time: 2 hour  
+Acceptance Criteria 1:   
+Acceptance Criteria 2:   
+Acceptance Criteria 3:  
+Status: Thomas fisher  
 
 *** 
 Finishing this one off as i couldn't last week
