@@ -131,7 +131,7 @@ Acceptance Criteria 2: Add Points Model
 Status: 
 
 ### I am not sure who the scrum master is this week but can you please move the following tasks
-
+## Sprint 3 Week 2
 ***
 
 As Steve I want the obstacle spawn rate to increase based upon my movement speed so that the faster I move the more challenging the game becomes. 
@@ -179,4 +179,41 @@ Acceptance Criteria 1: score correctly displayed after game has ended
 Acceptance Criteria 2: returns the player to the main menu  
 Acceptance Criteria 3: Saved as a prefab  
 Acceptance Criteria 4: Background and sound place holder added ready to be changed  
-Status:Thomas Fisher  
+Status:Thomas Fisher 
+
+## Sprint 3 Week 3
+
+***
+
+Test kinect in game scenes  
+Estimated Time:  hour  
+Acceptance Criteria 1:  
+Acceptance Criteria 2:  
+Acceptance Criteria 3: 
+Status: Thomas fisher
+
+***
+
+Test kinect movement in loading scene
+Estimated Time:  hour  
+Acceptance Criteria 1:  
+Acceptance Criteria 2:  
+Acceptance Criteria 3: 
+Status: Thomas fisher 
+
+*** 
+Finishing this one off as i couldn't last week
+
+As Steve I want the obstacle spawn rate to increase based upon my movement speed so that the faster I move the more challenging the game becomes. 
+Acceptance Criteria 1:  Both tasks completed   
+Estimated Time: 2 hour 
+ 
+Task 1 = Implement object spawn rate based on speed  
+Acceptance Criteria 1: Object spawn rate changes based upon player speed   
+Acceptance Criteria 2: Does not cause any FPS issues  
+Acceptance Criteria 1: Variables are easily editable in unity editor  
+Estimated Time: 1 hour    
+Status: Thomas Fisher     
+
+Task 2 = Test spawn rate speed  
+Acceptance Criteria 1: 
