@@ -61,15 +61,6 @@ Status:
 
 ***
 
-Background Image for Score Screen  
-Estimated Time:  hour  
-Acceptance Criteria 1:  
-Acceptance Criteria 2:  
-Acceptance Criteria 3: 
-Status:  
-
-***
-
 Destruction effect on collision  
 Estimated Time:  hour  
 Acceptance Criteria 1:  
