@@ -52,7 +52,7 @@ Status:
 
 ***
 
-Background Image for Score Screen
+Background Image for Score Screen  
 Estimated Time:  hour  
 Acceptance Criteria 1:  
 Acceptance Criteria 2:  
@@ -61,7 +61,7 @@ Status:
 
 ***
 
-Cheering sound for Score Screen
+Cheering sound for Score Screen  
 Estimated Time:  hour  
 Acceptance Criteria 1:  
 Acceptance Criteria 2:  
@@ -70,7 +70,7 @@ Status:
 
 ***
 
-Item pickup implemented
+Item pickup implemented  
 Estimated Time:  hour  
 Acceptance Criteria 1:  
 Acceptance Criteria 2:  
@@ -79,16 +79,16 @@ Status:
 
 ***
 
-Clean up code
-Estimated Time:  hour  
-Acceptance Criteria 1: remove all code that's not needed  
-Acceptance Criteria 2:  
+Clean up code  
+Estimated Time:  hour   
+Acceptance Criteria 1: remove all code that's not needed   
+Acceptance Criteria 2:   
 Acceptance Criteria 3: 
 Status:  
 
 ***
 
-Texture Goggles
+Texture Goggles  
 Estimated Time:  hour  
 Acceptance Criteria 1: 
 Acceptance Criteria 2:  
@@ -97,7 +97,7 @@ Status:
 
 ***
 
-Texture helmet
+Texture helmet  
 Estimated Time:  hour  
 Acceptance Criteria 1: 
 Acceptance Criteria 2:  
@@ -106,7 +106,7 @@ Status:
 
 ***
 
-Texture kayak
+Texture kayak  
 Estimated Time:  hour  
 Acceptance Criteria 1: 
 Acceptance Criteria 2:  
