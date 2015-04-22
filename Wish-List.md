@@ -184,15 +184,25 @@ Status:Thomas Fisher
 ## Sprint 3 Week 3
 
 ***
-
-Test kinect in game scenes   
-Estimated Time: 4 hour  
+Test kinect controls within the game
+Estimated Time: 6 hour  
+Task 1
+Research into how kinect works
+Estimated Time: 2 hour  
 Acceptance Criteria 1:  
 Acceptance Criteria 2:  
 Acceptance Criteria 3: 
 Status: Thomas fisher  
 
-***
+Task 2
+Test kinect in game scenes   
+Estimated Time: 2 hour  
+Acceptance Criteria 1:  
+Acceptance Criteria 2:  
+Acceptance Criteria 3: 
+Status: Thomas fisher  
+
+Task 3
 
 Test kinect movement in loading scene  
 Estimated Time: 2 hour  
