@@ -227,13 +227,13 @@ Status: Thomas Fisher
 
 *** 
 
-Finishing this one off as i couldn't last week
+Finishing this one off as i couldn't last week  
 
 As Steve I want the obstacle spawn rate to increase based upon my movement speed so that the faster I move the more challenging the game becomes.  
-Estimated Time: 1 hour 
+Estimated Time: 1 hour  
 Acceptance Criteria 1: Object spawn rate changes based upon player movement speed   
-Acceptance Criteria 2: Does not cause any FPS issues or stuttering 
-Acceptance Criteria 3: Variables are easily editable in unity editor  
+Acceptance Criteria 2: Does not cause any FPS issues or stuttering  
+Acceptance Criteria 3: Variables are easily editable in unity editor   
 Acceptance Criteria 4: Ensure that there is always a route that can be taken  
 Acceptance Criteria 5: Use trial and error to get a good balance of spawn rate  
 Status: Thomas Fisher  
