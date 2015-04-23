@@ -104,12 +104,12 @@ Status:
 
 ***
 
-Clean up code  
-Estimated Time:  hour   
-Acceptance Criteria 1: remove all code that's not needed   
-Acceptance Criteria 2:   
-Acceptance Criteria 3: 
-Status:  
+Clean up code   
+Estimated Time:  hour    
+Acceptance Criteria 1: remove all code that's not needed    
+Acceptance Criteria 2:    
+Acceptance Criteria 3:   
+Status:   
 
 ***
 
