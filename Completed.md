@@ -704,8 +704,11 @@ Status: Accepted
 
 ***
 
-As Ann i want to be able to have a executable version of the game so that i am able to play the game on any machine.
-Estimated Time: 1 hour
-Acceptance Criteria 1: Executable solution created
-Acceptance Criteria 2: Runs correctly and can be played
-Status: Accepted
+As Ann i want to be able to have a executable version of the game so that i am able to play the game on any machine.    
+Estimated Time: 1 hour  
+Acceptance Criteria 1: Executable solution created  
+Acceptance Criteria 2: Runs correctly and can be played  
+Status: Accepted  
+
+***
+
