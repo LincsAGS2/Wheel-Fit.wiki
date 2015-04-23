@@ -682,3 +682,19 @@ Estimated Time: 2 hours
 Acceptance Criteria 1:  Effect looks realistic  
 Acceptance Criteria 2:  Doesn't obscure screen too much  
 Status: \<Accepted\> 
+
+***
+
+**As a casual gamer I want a game that provides visual alerts when my character takes damage.**  
+Estimated time: 4hrs  
+* Acceptance criteria 1: Find or create splat images for both levels in the game  
+* Acceptance criteria 2: One water splat, one snow splat  
+Status: Accepted  
+
+***
+
+**As a visually impaired gamer I want important information to stand out on a clear and visually appealing overlay.**   
+Estimated time: 4hrs   
+Acceptance criteria 1: Different overlays for each level   
+Acceptance criteria 2: Overlays are of an appropriate size   
+Status: Accepted
