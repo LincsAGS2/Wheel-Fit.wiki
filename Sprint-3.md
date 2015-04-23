@@ -32,21 +32,9 @@ Estimated Time: 2 hour
 * Acceptance criteria 3: Rainfall should be visible over skybox.  
 Status: Will - TestMe  
 
-***
-
-**As a casual gamer I want a game that provides visual alerts when my character takes damage.**  
-Estimated time: 4hrs  
-* Acceptance criteria 1: Find or create splat images for both levels in the game  
-* Acceptance criteria 2: One water splat, one snow splat  
-Status: Alex - TestME  
 
 ***
 
-**As a visually impaired gamer I want important information to stand out on a clear and visually appealing overlay.**   
-Estimated time: 4hrs   
-Acceptance criteria 1: Different overlays for each level   
-Acceptance criteria 2: Overlays are of an appropriate size   
-Status: Alex - TestME  
 
 ### Critical Tasks 
  
