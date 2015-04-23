@@ -685,6 +685,9 @@ Status: \<Accepted\>
 
 ***
 
+### Sprint 3 Week 3
+
+
 **As a casual gamer I want a game that provides visual alerts when my character takes damage.**  
 Estimated time: 4hrs  
 * Acceptance criteria 1: Find or create splat images for both levels in the game  
