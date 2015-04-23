@@ -33,15 +33,6 @@ Status:
 
 ***
 
-Additional Obstacles  
-Estimated Time:  hour  
-Acceptance Criteria 1:  
-Acceptance Criteria 2:  
-Acceptance Criteria 3: 
-Status:  
-
-***
-
 Background and GUI images added to the game that were created  
 Estimated Time:  hour  
 Acceptance Criteria 1:  
@@ -49,31 +40,6 @@ Acceptance Criteria 2:
 Acceptance Criteria 3: 
 Status:  
 
-***
-
-Models that have been created added to game with colliders   
-Estimated Time:  hour  
-Acceptance Criteria 1:  
-Acceptance Criteria 2:  
-Acceptance Criteria 3: 
-Status:  
-
-***
-
-Create executable solution ready for presentation / public use  
-Estimated Time:  hour  
-Acceptance Criteria 1:  
-Acceptance Criteria 2:  
-Acceptance Criteria 3: 
-Status:  
-
-***
-Rain effect added ( already made)  
-Estimated Time:  hour  
-Acceptance Criteria 1:  
-Acceptance Criteria 2:  
-Acceptance Criteria 3: 
-Status:  
 
 ***
 
@@ -211,10 +177,10 @@ Status:Thomas Fisher
 
 ***
 Test kinect controls within the game
-Estimated Time: 6 hour  
+Estimated Time: 5 hour  
 Task 1
 Research into how kinect works
-Estimated Time: 2 hour  
+Estimated Time: 1 hour  
 Acceptance Criteria 1:  
 Acceptance Criteria 2:  
 Acceptance Criteria 3: 
@@ -235,25 +201,41 @@ Estimated Time: 2 hour
 Acceptance Criteria 1:   
 Acceptance Criteria 2:   
 Acceptance Criteria 3:  
-Status: Thomas fisher  
+Status: Thomas fisher 
+
+***
+
+Add already created models and effects to the game
+Estimated Time: 1 hour  
+Acceptance Criteria 1: Rain effect added ( already made)   
+Acceptance Criteria 2: Kyak model added to npc's   
+Acceptance Criteria 3: Speed powerup model added  
+Acceptance Criteria 4: points powerup model added  
+Acceptance Criteria 5: Snow drift model added  
+Acceptance Criteria 6: Flag model added  
+Status: Thomas Fisher  
+
+***
+
+Create executable solution ready for presentation / public use  
+Estimated Time: 1 hour  
+Acceptance Criteria 1:  
+Acceptance Criteria 2:  
+Acceptance Criteria 3: 
+Status: Thomas Fisher  
 
 *** 
+
 Finishing this one off as i couldn't last week
 
-As Steve I want the obstacle spawn rate to increase based upon my movement speed so that the faster I move the more challenging the game becomes. 
-Acceptance Criteria 1:  Both tasks completed   
-Estimated Time: 2 hour 
- 
-Task 1 = Implement object spawn rate based on speed  
+As Steve I want the obstacle spawn rate to increase based upon my movement speed so that the faster I move the more challenging the game becomes.  
+Estimated Time: 1 hour 
 Acceptance Criteria 1: Object spawn rate changes based upon player speed   
 Acceptance Criteria 2: Does not cause any FPS issues  
-Acceptance Criteria 1: Variables are easily editable in unity editor  
-Estimated Time: 1 hour    
-Status: Thomas Fisher     
-
-Task 2 = Test spawn rate speed  
-Acceptance Criteria 1: Test spawn rate speed  
-Acceptance Criteria 2: Ensure that there all ways a rout that can be taken  
-Acceptance Criteria 3: Use trial and error to get a good balance of spawn rate  
+Acceptance Criteria 3: Variables are easily editable in unity editor  
+Acceptance Criteria 4: Test spawn rate speed  
+Acceptance Criteria 5: Ensure that there all ways a route that can be taken  
+Acceptance Criteria 6: Use trial and error to get a good balance of spawn rate  
 Estimated Time: 1 hour  
 Status: Thomas Fisher  
+
