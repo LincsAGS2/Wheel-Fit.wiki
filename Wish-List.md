@@ -205,7 +205,7 @@ Status: Thomas fisher
 
 ***
 
-Add already created models and effects to the game
+Add already created models and effects to the game  
 Estimated Time: 1 hour  
 Acceptance Criteria 1: Rain effect added ( already made)   
 Acceptance Criteria 2: Kyak model added to npc's   
