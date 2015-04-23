@@ -42,7 +42,25 @@ Status:
 
 ***
 
-Create executable solution ready for presentation / public use
+Background and GUI images added to the game that were created  
+Estimated Time:  hour  
+Acceptance Criteria 1:  
+Acceptance Criteria 2:  
+Acceptance Criteria 3: 
+Status:  
+
+***
+
+Models that have been created added to game with colliders   
+Estimated Time:  hour  
+Acceptance Criteria 1:  
+Acceptance Criteria 2:  
+Acceptance Criteria 3: 
+Status:  
+
+***
+
+Create executable solution ready for presentation / public use  
 Estimated Time:  hour  
 Acceptance Criteria 1:  
 Acceptance Criteria 2:  
