@@ -115,7 +115,7 @@ Status:
 
 Texture Goggles  
 Estimated Time:  hour  
-Acceptance Criteria 1: 
+Acceptance Criteria 1:  
 Acceptance Criteria 2:  
 Acceptance Criteria 3: 
 Status:  
@@ -124,7 +124,7 @@ Status:
 
 Texture helmet  
 Estimated Time:  hour  
-Acceptance Criteria 1: 
+Acceptance Criteria 1:  
 Acceptance Criteria 2:  
 Acceptance Criteria 3: 
 Status:  
@@ -133,7 +133,7 @@ Status:
 
 Texture kayak  
 Estimated Time:  hour  
-Acceptance Criteria 1: 
+Acceptance Criteria 1:  
 Acceptance Criteria 2:  
 Acceptance Criteria 3: 
 Status:  
